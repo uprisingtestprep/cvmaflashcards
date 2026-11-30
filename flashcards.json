@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "front": "What is the key clinical point about Why Structure Comes Before Disease?",
+    "back": "Cardiovascular medicine is easiest to understand when the heart is treated as part of a connected system rather than as an isolated pump."
+  },
+  {
+    "id": 2,
+    "chapter": 1,
+    "front": "What is the key clinical point about The Heart Within the Thorax?",
+    "back": "The heart lies in the middle mediastinum between the lungs."
+  },
+  {
+    "id": 3,
+    "chapter": 1,
+    "front": "What is the key clinical point about Valves as Pressure-Controlled Gates?",
+    "back": "The heart valves do not actively pull themselves open and shut."
+  },
+  {
+    "id": 4,
+    "chapter": 1,
+    "front": "What is the key clinical point about Coronary Supply and Venous Drainage?",
+    "back": "The myocardium requires a continuous oxygen supply."
+  },
+  {
+    "id": 5,
+    "chapter": 1,
+    "front": "What is the key clinical point about Electrical Activation and Mechanical Pumping?",
+    "back": "The sinoatrial node is normally the dominant pacemaker."
+  },
+  {
+    "id": 6,
+    "chapter": 1,
+    "front": "What is the key clinical point about Cardiac Output, Pressure, and Oxygen Delivery?",
+    "back": "Cardiac output is the volume of blood pumped by one ventricle each minute."
+  },
+  {
+    "id": 7,
+    "chapter": 1,
+    "front": "What is the key clinical point about Development From Fetal to Newborn Circulation?",
+    "back": "Fetal circulation uses the placenta rather than the lungs for gas exchange."
+  },
+  {
+    "id": 8,
+    "chapter": 1,
+    "front": "What is the key clinical point about The Vascular Tree and the Microcirculation?",
+    "back": "The heart creates flow, but the vessels determine where that flow goes and what pressure is needed to sustain it."
+  },
+  {
+    "id": 9,
+    "chapter": 1,
+    "front": "What is the key clinical point about Pressure, Flow, and Resistance?",
+    "back": "Flow through a vascular bed depends on the pressure difference between its entrance and exit divided by its resistance."
+  },
+  {
+    "id": 10,
+    "chapter": 1,
+    "front": "What is the key clinical point about Autonomic and Hormonal Control?",
+    "back": "The autonomic nervous system adjusts cardiovascular performance from moment to moment."
+  },
+  {
+    "id": 11,
+    "chapter": 1,
+    "front": "What is the key clinical point about A Clinical Framework for Ventricular Failure?",
+    "back": "When evaluating a patient with suspected pump failure, separate congestion from hypoperfusion."
+  },
+  {
+    "id": 12,
+    "chapter": 1,
+    "front": "What is the key clinical point about Case Study: Acute Right Ventricular Pressure Overload?",
+    "back": "A 62-year-old woman is admitted with sudden pleuritic chest pain, shortness of breath, and light-headedness."
+  },
+  {
+    "id": 13,
+    "chapter": 1,
+    "front": "What is the key clinical point about Case Study: Preserved Ejection Fraction Does Not Mean Normal Filling?",
+    "back": "A 74-year-old man with long-standing hypertension reports gradually worsening exertional breathlessness."
+  },
+  {
+    "id": 14,
+    "chapter": 1,
+    "front": "What is the key clinical point about Bedside Integration?",
+    "back": "An efficient cardiovascular examination connects observable signs to physiology."
+  },
+  {
+    "id": 15,
+    "chapter": 1,
+    "front": "What is the key clinical point about Pressure-Volume Loops?",
+    "back": "A ventricular pressure-volume loop displays one cardiac cycle with volume on the horizontal axis and pressure on the vertical axis."
+  },
+  {
+    "id": 16,
+    "chapter": 1,
+    "front": "What is the key clinical point about Interstitial Fluid and the Lymphatic System?",
+    "back": "Fluid continuously filters from capillaries into the interstitial space."
+  },
+  {
+    "id": 17,
+    "chapter": 2,
+    "front": "What is the key clinical point about The Cardiomyocyte as a Working Cell?",
+    "back": "Each heartbeat begins as an electrical event and ends as coordinated mechanical work."
+  },
+  {
+    "id": 18,
+    "chapter": 2,
+    "front": "What is the key clinical point about The Ventricular Action Potential?",
+    "back": "The action potential of a working ventricular cardiomyocyte has several phases."
+  },
+  {
+    "id": 19,
+    "chapter": 2,
+    "front": "What is the key clinical point about Excitation-Contraction Coupling?",
+    "back": "Excitation-contraction coupling is the link between an action potential and mechanical contraction."
+  },
+  {
+    "id": 20,
+    "chapter": 2,
+    "front": "What is the key clinical point about Adrenergic Signaling and Reserve?",
+    "back": "Beta-1 adrenergic receptors on cardiomyocytes respond to sympathetic stimulation."
+  },
+  {
+    "id": 21,
+    "chapter": 2,
+    "front": "What is the key clinical point about ATP: The Immediate Energy Currency?",
+    "back": "Every component of the cardiac cycle has an energy cost."
+  },
+  {
+    "id": 22,
+    "chapter": 2,
+    "front": "What is the key clinical point about Energy Failure and Ischemia?",
+    "back": "Ischemia means inadequate blood flow for tissue need."
+  },
+  {
+    "id": 23,
+    "chapter": 2,
+    "front": "What is the key clinical point about From Molecular Mechanism to Medication?",
+    "back": "Many cardiovascular drugs act by changing ion movement, calcium handling, receptor signaling, or energy demand."
+  },
+  {
+    "id": 24,
+    "chapter": 2,
+    "front": "What is the key clinical point about Calcium Handling in Disease?",
+    "back": "Healthy contraction requires calcium release that is large enough, timed correctly, and followed by efficient calcium removal."
+  },
+  {
+    "id": 25,
+    "chapter": 2,
+    "front": "What is the key clinical point about The Sarcomere and Force Generation?",
+    "back": "The sarcomere is bordered by Z lines."
+  },
+  {
+    "id": 26,
+    "chapter": 2,
+    "front": "What is the key clinical point about Mitochondria, Oxidative Stress, and Remodeling?",
+    "back": "Mitochondria occupy a large fraction of cardiomyocyte volume because the heart has a continuous energy requirement."
+  },
+  {
+    "id": 27,
+    "chapter": 2,
+    "front": "What is the key clinical point about Case Study: From Ischemia to Electrical Instability?",
+    "back": "A 58-year-old man develops crushing central chest pressure while climbing stairs."
+  },
+  {
+    "id": 28,
+    "chapter": 2,
+    "front": "What is the key clinical point about Case Study: Why a Faster Heart Rate Is Not Always Better?",
+    "back": "A patient with fever and dehydration has sinus tachycardia at 145 beats per minute."
+  },
+  {
+    "id": 29,
+    "chapter": 2,
+    "front": "What is the key clinical point about Signaling Beyond the Cardiomyocyte?",
+    "back": "Cardiovascular cells constantly communicate with nearby cells and with the circulation."
+  },
+  {
+    "id": 30,
+    "chapter": 2,
+    "front": "What is the key clinical point about Metabolic Flexibility and Cardiometabolic Disease?",
+    "back": "The healthy heart shifts its use of fuel according to availability and workload."
+  },
+  {
+    "id": 31,
+    "chapter": 2,
+    "front": "What is the key clinical point about A Practical Map of Drug Effects?",
+    "back": "Drug mechanisms become easier to remember when linked to a location in the cardiac system."
+  },
+  {
+    "id": 32,
+    "chapter": 2,
+    "front": "What is the key clinical point about Endothelial Signaling?",
+    "back": "The endothelium is a dynamic organ lining the circulation."
+  },
+  {
+    "id": 33,
+    "chapter": 3,
+    "front": "What is the key clinical point about The Vessel Wall as an Organ?",
+    "back": "Blood vessels are active tissues, not inert tubes."
+  },
+  {
+    "id": 34,
+    "chapter": 3,
+    "front": "What is the key clinical point about Endothelial Control of Vascular Tone?",
+    "back": "Nitric oxide is a central endothelial signal."
+  },
+  {
+    "id": 35,
+    "chapter": 3,
+    "front": "What is the key clinical point about Inflammation and Atherosclerosis?",
+    "back": "Atherosclerosis begins in the arterial intima, the inner layer beneath the endothelium."
+  },
+  {
+    "id": 36,
+    "chapter": 3,
+    "front": "What is the key clinical point about Primary Hemostasis: The Platelet Response?",
+    "back": "Hemostasis is the coordinated process that stops bleeding after vascular injury while keeping blood fluid elsewhere."
+  },
+  {
+    "id": 37,
+    "chapter": 3,
+    "front": "What is the key clinical point about Secondary Hemostasis and Fibrinolysis?",
+    "back": "Secondary hemostasis strengthens the platelet plug with fibrin."
+  },
+  {
+    "id": 38,
+    "chapter": 3,
+    "front": "What is the key clinical point about Virchow’s Triad at the Bedside?",
+    "back": "Virchow’s triad describes three broad conditions that promote thrombosis: altered blood flow, vessel-wall injury, and hypercoagulability."
+  },
+  {
+    "id": 39,
+    "chapter": 3,
+    "front": "What is the key clinical point about Arterial Wall Architecture?",
+    "back": "Large arteries contain an intima, media, and adventitia."
+  },
+  {
+    "id": 40,
+    "chapter": 3,
+    "front": "What is the key clinical point about Endothelial Mechanosensing?",
+    "back": "Endothelial cells sense shear through surface structures, junctions, the cytoskeleton, and ion channels."
+  },
+  {
+    "id": 41,
+    "chapter": 3,
+    "front": "What is the key clinical point about The Endothelial Glycocalyx?",
+    "back": "The glycocalyx is a carbohydrate-rich layer extending from the endothelial surface."
+  },
+  {
+    "id": 42,
+    "chapter": 3,
+    "front": "What is the key clinical point about Nitric Oxide Biology?",
+    "back": "Endothelial nitric-oxide synthase requires oxygen, L-arginine, tetrahydrobiopterin, and other cofactors."
+  },
+  {
+    "id": 43,
+    "chapter": 3,
+    "front": "What is the key clinical point about Prostanoids and Endothelin?",
+    "back": "Endothelial cyclooxygenase produces prostacyclin, which raises platelet and smooth-muscle cyclic AMP, reducing aggregation and promoting dilation."
+  },
+  {
+    "id": 44,
+    "chapter": 3,
+    "front": "What is the key clinical point about Smooth-Muscle Contraction?",
+    "back": "Vascular smooth muscle contracts when calcium binds calmodulin and activates myosin light-chain kinase."
+  },
+  {
+    "id": 45,
+    "chapter": 3,
+    "front": "What is the key clinical point about Autoregulation?",
+    "back": "Organs maintain relatively stable flow across a pressure range by changing arteriolar resistance."
+  },
+  {
+    "id": 46,
+    "chapter": 3,
+    "front": "What is the key clinical point about Microcirculation and Exchange?",
+    "back": "Capillary exchange reflects hydrostatic and oncotic pressures, endothelial permeability, and lymphatic return."
+  },
+  {
+    "id": 47,
+    "chapter": 3,
+    "front": "What is the key clinical point about Veins and Venous Return?",
+    "back": "Veins contain most of the blood volume and act as a capacitance reservoir."
+  },
+  {
+    "id": 48,
+    "chapter": 3,
+    "front": "What is the key clinical point about Vascular Permeability?",
+    "back": "Endothelial junctions regulate passage between cells, while vesicular pathways transport selected molecules through cells."
+  },
+  {
+    "id": 49,
+    "chapter": 4,
+    "front": "What is the key clinical point about Genetics Changes the Clinical Question?",
+    "back": "Some cardiovascular disorders result mainly from one disease-causing gene variant."
+  },
+  {
+    "id": 50,
+    "chapter": 4,
+    "front": "What is the key clinical point about Family History and the Three-Generation Pedigree?",
+    "back": "The first genetic test in cardiovascular medicine is often a careful family history."
+  },
+  {
+    "id": 51,
+    "chapter": 4,
+    "front": "What is the key clinical point about Interpreting Genetic Results?",
+    "back": "Laboratories classify variants using evidence about population frequency, computational data, functional studies, segregation in families, and reports in affected individuals."
+  },
+  {
+    "id": 52,
+    "chapter": 4,
+    "front": "What is the key clinical point about Major Inherited Cardiovascular Conditions?",
+    "back": "Hypertrophic cardiomyopathy is commonly associated with variants in genes that encode sarcomere proteins."
+  },
+  {
+    "id": 53,
+    "chapter": 4,
+    "front": "What is the key clinical point about Precision Medicine: Promise and Limits?",
+    "back": "Precision medicine means tailoring prevention, diagnosis, or treatment using relevant individual information."
+  },
+  {
+    "id": 54,
+    "chapter": 4,
+    "front": "What is the key clinical point about Counseling, Consent, and Family Communication?",
+    "back": "Genetic testing can affect more than the person providing the sample."
+  },
+  {
+    "id": 55,
+    "chapter": 4,
+    "front": "What is the key clinical point about DNA, Genes, and Variation?",
+    "back": "DNA contains nucleotide sequences organized into chromosomes."
+  },
+  {
+    "id": 56,
+    "chapter": 4,
+    "front": "What is the key clinical point about Mendelian Inheritance?",
+    "back": "Autosomal dominant disease can appear in successive generations, with each child of a heterozygous carrier having a one-in-two chance of inheriting the variant."
+  },
+  {
+    "id": 57,
+    "chapter": 4,
+    "front": "What is the key clinical point about De Novo Variation and Mosaicism?",
+    "back": "A de novo variant arises in the egg, sperm, or early embryo and may explain disease without a family history."
+  },
+  {
+    "id": 58,
+    "chapter": 4,
+    "front": "What is the key clinical point about Building the Phenotype Before Testing?",
+    "back": "The phenotype directs gene selection and interpretation."
+  },
+  {
+    "id": 59,
+    "chapter": 4,
+    "front": "What is the key clinical point about Variant Classification?",
+    "back": "Classification weighs population frequency, predicted molecular consequence, functional evidence, segregation, de novo occurrence, phenotype specificity, and prior observations."
+  },
+  {
+    "id": 60,
+    "chapter": 4,
+    "front": "What is the key clinical point about Variants of Uncertain Significance?",
+    "back": "A VUS is expected in many large panels."
+  },
+  {
+    "id": 61,
+    "chapter": 4,
+    "front": "What is the key clinical point about Hypertrophic Cardiomyopathy Genetics?",
+    "back": "Pathogenic variants most often affect sarcomere proteins."
+  },
+  {
+    "id": 62,
+    "chapter": 4,
+    "front": "What is the key clinical point about Dilated Cardiomyopathy Genetics?",
+    "back": "Dilated cardiomyopathy genes encode sarcomere, cytoskeleton, desmosome, nuclear envelope, and RNA-processing proteins."
+  },
+  {
+    "id": 63,
+    "chapter": 4,
+    "front": "What is the key clinical point about Arrhythmogenic Cardiomyopathy?",
+    "back": "Arrhythmogenic cardiomyopathy is often caused by variants affecting desmosomal or related proteins."
+  },
+  {
+    "id": 64,
+    "chapter": 4,
+    "front": "What is the key clinical point about Channelopathies?",
+    "back": "Long QT syndrome genes affect potassium, sodium, or calcium handling."
+  },
+  {
+    "id": 65,
+    "chapter": 5,
+    "front": "What is the key clinical point about Inflammation: Protection That Can Become Injury?",
+    "back": "Inflammation is a normal protective response to infection, trauma, and tissue injury."
+  },
+  {
+    "id": 66,
+    "chapter": 5,
+    "front": "What is the key clinical point about Immune Cells in the Artery Wall?",
+    "back": "When an endothelial surface becomes activated, it expresses molecules that slow circulating leukocytes and allow them to move into the vessel wall."
+  },
+  {
+    "id": 67,
+    "chapter": 5,
+    "front": "What is the key clinical point about Inflammation After Myocardial Injury?",
+    "back": "Myocardial infarction causes cell death and release of intracellular danger signals."
+  },
+  {
+    "id": 68,
+    "chapter": 5,
+    "front": "What is the key clinical point about Autoimmunity, Infection, and the Heart?",
+    "back": "Autoimmune and systemic inflammatory diseases can increase cardiovascular risk through endothelial activation, accelerated atherosclerosis, thrombosis, myocardial inflammation, pericardial disease, and treatment-related effects."
+  },
+  {
+    "id": 69,
+    "chapter": 5,
+    "front": "What is the key clinical point about Inflammation, Thrombosis, and Plaque Events?",
+    "back": "Inflammation can make a clot more likely by activating endothelium, increasing tissue-factor activity, altering platelet behavior, and reducing normal anticoagulant and fibrinolytic balance."
+  },
+  {
+    "id": 70,
+    "chapter": 5,
+    "front": "What is the key clinical point about Biomarkers and Residual Inflammatory Risk?",
+    "back": "High-sensitivity C-reactive protein, commonly called hsCRP, measures a liver-produced protein that rises in response to inflammation."
+  },
+  {
+    "id": 71,
+    "chapter": 5,
+    "front": "What is the key clinical point about Clonal Hematopoiesis and Cardiovascular Risk?",
+    "back": "With aging, blood-forming cells can acquire somatic mutations that permit one clone of cells to expand."
+  },
+  {
+    "id": 72,
+    "chapter": 5,
+    "front": "What is the key clinical point about Bedside Integration?",
+    "back": "A patient with chest pain, fever, elevated inflammatory markers, and new heart failure may have many possible processes: acute coronary syndrome, myocarditis, infective endocarditis, pulmonary embolism, pneumonia with demand ischemia, autoimmune disease, or sepsis-related myocardial dysfunction."
+  },
+  {
+    "id": 73,
+    "chapter": 5,
+    "front": "What is the key clinical point about Recognizing Danger and Damage?",
+    "back": "Innate immunity detects conserved microbial structures and molecules released by injured cells through pattern-recognition receptors."
+  },
+  {
+    "id": 74,
+    "chapter": 5,
+    "front": "What is the key clinical point about Cytokines, Chemokines, and Adhesion?",
+    "back": "Cytokines alter cell behavior locally and systemically."
+  },
+  {
+    "id": 75,
+    "chapter": 5,
+    "front": "What is the key clinical point about Complement?",
+    "back": "Complement proteins circulate in inactive forms and activate through several pathways."
+  },
+  {
+    "id": 76,
+    "chapter": 5,
+    "front": "What is the key clinical point about Inflammasomes?",
+    "back": "Inflammasomes are intracellular protein complexes that respond to danger signals and promote maturation of interleukin-1 family cytokines."
+  },
+  {
+    "id": 77,
+    "chapter": 5,
+    "front": "What is the key clinical point about Resolution of Inflammation?",
+    "back": "Resolution is an active biological program, not passive fading."
+  },
+  {
+    "id": 78,
+    "chapter": 5,
+    "front": "What is the key clinical point about Immunity in Atherosclerosis?",
+    "back": "Retained apoB-containing particles become modified and trigger endothelial activation."
+  },
+  {
+    "id": 79,
+    "chapter": 5,
+    "front": "What is the key clinical point about Acute Coronary Syndrome?",
+    "back": "Plaque disruption exposes tissue factor and matrix to blood."
+  },
+  {
+    "id": 80,
+    "chapter": 5,
+    "front": "What is the key clinical point about Ischemia-Reperfusion Injury?",
+    "back": "Restoring blood flow saves myocardium but can produce a burst of reactive oxygen species, calcium overload, mitochondrial dysfunction, endothelial swelling, and immune activation."
+  },
+  {
+    "id": 81,
+    "chapter": 6,
+    "front": "What is the key clinical point about Pharmacology Begins With Physiology?",
+    "back": "Cardiovascular medicines work by changing one or more parts of the circulation: vascular tone, heart rate, contractility, filling pressure, fluid balance, thrombosis, lipid burden, inflammation, or neurohormonal signaling."
+  },
+  {
+    "id": 82,
+    "chapter": 6,
+    "front": "What is the key clinical point about Renin-Angiotensin-Aldosterone System Medicines?",
+    "back": "Angiotensin-converting enzyme inhibitors reduce formation of angiotensin II."
+  },
+  {
+    "id": 83,
+    "chapter": 6,
+    "front": "What is the key clinical point about Antithrombotic Therapy?",
+    "back": "Antiplatelet medicines reduce platelet activation and aggregation."
+  },
+  {
+    "id": 84,
+    "chapter": 6,
+    "front": "What is the key clinical point about Lipid-Lowering Therapy?",
+    "back": "Statins reduce low-density lipoprotein cholesterol by inhibiting HMG-CoA reductase and increasing hepatic clearance of LDL-containing particles."
+  },
+  {
+    "id": 85,
+    "chapter": 6,
+    "front": "What is the key clinical point about SGLT2 Inhibitors and Newer Therapeutic Models?",
+    "back": "Sodium-glucose cotransporter-2 inhibitors were developed for diabetes but have important benefits in selected heart-failure and kidney-disease populations, including people without diabetes."
+  },
+  {
+    "id": 86,
+    "chapter": 6,
+    "front": "What is the key clinical point about Pharmacokinetics and Pharmacodynamics?",
+    "back": "Pharmacokinetics describes what the body does to a drug through absorption, distribution, metabolism, and elimination."
+  },
+  {
+    "id": 87,
+    "chapter": 6,
+    "front": "What is the key clinical point about Receptors and Dose Response?",
+    "back": "Agonists activate receptors, antagonists block them, and partial agonists produce a limited response while competing with full agonists."
+  },
+  {
+    "id": 88,
+    "chapter": 6,
+    "front": "What is the key clinical point about Drug Interactions?",
+    "back": "Pharmacokinetic interactions change concentration through absorption, metabolic enzymes, or transporters."
+  },
+  {
+    "id": 89,
+    "chapter": 6,
+    "front": "What is the key clinical point about ACE Inhibitors and Angiotensin Receptor Blockers?",
+    "back": "ACE inhibitors reduce angiotensin II and bradykinin breakdown."
+  },
+  {
+    "id": 90,
+    "chapter": 6,
+    "front": "What is the key clinical point about Angiotensin-Receptor Neprilysin Inhibition?",
+    "back": "Sacubitril inhibits neprilysin, increasing vasoactive peptides that support natriuresis and vasodilation, while valsartan blocks angiotensin signaling."
+  },
+  {
+    "id": 91,
+    "chapter": 6,
+    "front": "What is the key clinical point about Mineralocorticoid Receptor Antagonists?",
+    "back": "Spironolactone and eplerenone block aldosterone effects on sodium retention, potassium excretion, inflammation, and fibrosis."
+  },
+  {
+    "id": 92,
+    "chapter": 6,
+    "front": "What is the key clinical point about Beta Blockers?",
+    "back": "Beta-1 blockade slows rate, reduces contractility, decreases renin release, and lowers oxygen demand."
+  },
+  {
+    "id": 93,
+    "chapter": 6,
+    "front": "What is the key clinical point about Calcium-Channel Blockers?",
+    "back": "Dihydropyridines act mainly on vascular smooth muscle, lowering arterial resistance."
+  },
+  {
+    "id": 94,
+    "chapter": 6,
+    "front": "What is the key clinical point about Diuretics?",
+    "back": "Loop diuretics inhibit sodium transport in the thick ascending limb and provide powerful natriuresis."
+  },
+  {
+    "id": 95,
+    "chapter": 6,
+    "front": "What is the key clinical point about Vasodilators and Nitrates?",
+    "back": "Organic nitrates generate nitric oxide signaling, dilating veins more than arteries at common doses."
+  },
+  {
+    "id": 96,
+    "chapter": 6,
+    "front": "What is the key clinical point about Statins?",
+    "back": "Statins inhibit HMG-CoA reductase, reduce hepatic cholesterol synthesis, and increase LDL receptors."
+  },
+  {
+    "id": 97,
+    "chapter": 7,
+    "front": "What is the key clinical point about Begin With the Patient’s Story?",
+    "back": "Cardiovascular diagnosis begins before the electrocardiogram, laboratory panel, or imaging study."
+  },
+  {
+    "id": 98,
+    "chapter": 7,
+    "front": "What is the key clinical point about Risk Assessment Is More Than a Score?",
+    "back": "Risk assessment combines age, sex, blood pressure, lipids, diabetes, smoking, kidney function, weight, physical activity, diet, sleep, family history, and prior cardiovascular disease."
+  },
+  {
+    "id": 99,
+    "chapter": 7,
+    "front": "What is the key clinical point about Lifestyle, Medicines, and Family History?",
+    "back": "Ask directly about tobacco and nicotine use, alcohol, stimulants, cocaine, methamphetamine, supplements, over-the-counter medicines, diet, sleep, and physical activity."
+  },
+  {
+    "id": 100,
+    "chapter": 7,
+    "front": "What is the key clinical point about The Structure of a Cardiovascular History?",
+    "back": "A useful history begins with the patient's main concern in their own words, then defines chronology."
+  },
+  {
+    "id": 101,
+    "chapter": 7,
+    "front": "What is the key clinical point about Chest Discomfort?",
+    "back": "Ischemic discomfort is often pressure, heaviness, squeezing, burning, or tightness rather than sharp pain."
+  },
+  {
+    "id": 102,
+    "chapter": 7,
+    "front": "What is the key clinical point about Dyspnea?",
+    "back": "Dyspnea should be connected to a level of exertion and time course."
+  },
+  {
+    "id": 103,
+    "chapter": 7,
+    "front": "What is the key clinical point about Palpitations?",
+    "back": "Palpitations may feel rapid, irregular, skipped, forceful, or like a pause followed by a thump."
+  },
+  {
+    "id": 104,
+    "chapter": 7,
+    "front": "What is the key clinical point about Syncope and Presyncope?",
+    "back": "Syncope is transient loss of consciousness from global cerebral hypoperfusion with rapid onset, short duration, and spontaneous recovery."
+  },
+  {
+    "id": 105,
+    "chapter": 7,
+    "front": "What is the key clinical point about Edema and Abdominal Symptoms?",
+    "back": "Edema can arise from heart failure, venous disease, kidney or liver disease, lymphatic obstruction, medicines, or low protein."
+  },
+  {
+    "id": 106,
+    "chapter": 7,
+    "front": "What is the key clinical point about Claudication and Vascular Symptoms?",
+    "back": "Arterial claudication is reproducible muscle discomfort with walking that resolves after rest."
+  },
+  {
+    "id": 107,
+    "chapter": 7,
+    "front": "What is the key clinical point about Functional and Social History?",
+    "back": "Functional capacity can be described through walking distance, stairs, housework, shopping, employment, and personal care."
+  },
+  {
+    "id": 108,
+    "chapter": 7,
+    "front": "What is the key clinical point about Measuring Blood Pressure?",
+    "back": "The patient should rest quietly with back supported, feet on the floor, arm at heart level, and an empty bladder when possible."
+  },
+  {
+    "id": 109,
+    "chapter": 7,
+    "front": "What is the key clinical point about Pulse Examination?",
+    "back": "The radial pulse reveals rate, rhythm, volume, and contour."
+  },
+  {
+    "id": 110,
+    "chapter": 7,
+    "front": "What is the key clinical point about Jugular Venous Examination?",
+    "back": "The internal jugular venous pulse reflects right atrial pressure and events."
+  },
+  {
+    "id": 111,
+    "chapter": 7,
+    "front": "What is the key clinical point about Precordial Palpation?",
+    "back": "The apical impulse is normally brief and localized."
+  },
+  {
+    "id": 112,
+    "chapter": 7,
+    "front": "What is the key clinical point about Heart Sounds?",
+    "back": "The first sound reflects closure and tension of the atrioventricular valves."
+  },
+  {
+    "id": 113,
+    "chapter": 8,
+    "front": "What is the key clinical point about What an Electrocardiogram Records?",
+    "back": "An electrocardiogram records electrical activity from the surface of the body."
+  },
+  {
+    "id": 114,
+    "chapter": 8,
+    "front": "What is the key clinical point about A Systematic Reading Sequence?",
+    "back": "Use the same sequence every time: confirm patient and calibration; determine rate; determine rhythm; assess axis; measure intervals; examine P waves and QRS complexes; evaluate ST segments and T waves; then compare with prior tracings."
+  },
+  {
+    "id": 115,
+    "chapter": 8,
+    "front": "What is the key clinical point about Rhythm Recognition at the Bedside?",
+    "back": "Sinus tachycardia is usually a response to another process, such as fever, pain, hypovolemia, bleeding, hypoxemia, pulmonary embolism, anemia, stimulant use, or hyperthyroidism."
+  },
+  {
+    "id": 116,
+    "chapter": 8,
+    "front": "What is the key clinical point about ECG and Acute Care?",
+    "back": "An ECG is central to evaluation of chest pain, syncope, palpitations, suspected electrolyte disturbance, drug toxicity, and acute dyspnea."
+  },
+  {
+    "id": 117,
+    "chapter": 8,
+    "front": "What is the key clinical point about Leads as Electrical Viewpoints?",
+    "back": "Each lead records voltage difference along a particular axis."
+  },
+  {
+    "id": 118,
+    "chapter": 8,
+    "front": "What is the key clinical point about Calibration and Technical Quality?",
+    "back": "Standard paper speed is commonly 25 millimeters per second, and standard voltage calibration is 10 millimeters per millivolt."
+  },
+  {
+    "id": 119,
+    "chapter": 8,
+    "front": "What is the key clinical point about Calculating Rate?",
+    "back": "For a regular rhythm at standard speed, dividing 300 by the number of large squares between R waves estimates the rate."
+  },
+  {
+    "id": 120,
+    "chapter": 8,
+    "front": "What is the key clinical point about Determining Rhythm?",
+    "back": "Rhythm interpretation asks whether atrial activity is present, regular, and linked to the QRS."
+  },
+  {
+    "id": 121,
+    "chapter": 8,
+    "front": "What is the key clinical point about Electrical Axis?",
+    "back": "The QRS axis summarizes the average direction of ventricular depolarization in the frontal plane."
+  },
+  {
+    "id": 122,
+    "chapter": 8,
+    "front": "What is the key clinical point about PR Interval and Atrioventricular Block?",
+    "back": "First-degree atrioventricular block is prolonged conduction with every atrial impulse conducted."
+  },
+  {
+    "id": 123,
+    "chapter": 8,
+    "front": "What is the key clinical point about Bundle Branch and Fascicular Block?",
+    "back": "Right bundle-branch block delays right ventricular activation, producing a characteristic terminal rightward force in V1 and a broad terminal S wave in lateral leads."
+  },
+  {
+    "id": 124,
+    "chapter": 8,
+    "front": "What is the key clinical point about Ventricular Hypertrophy?",
+    "back": "Voltage criteria can support left or right ventricular hypertrophy but have limited sensitivity and specificity."
+  },
+  {
+    "id": 125,
+    "chapter": 8,
+    "front": "What is the key clinical point about Atrial Abnormality?",
+    "back": "Broad notched P waves can reflect left atrial conduction abnormality, while tall peaked inferior P waves can reflect right atrial abnormality."
+  },
+  {
+    "id": 126,
+    "chapter": 8,
+    "front": "What is the key clinical point about Pathologic Q Waves?",
+    "back": "Q waves can mark electrically silent scar after transmural injury, but small septal Q waves are normal in lateral leads."
+  },
+  {
+    "id": 127,
+    "chapter": 8,
+    "front": "What is the key clinical point about ST-Segment Elevation?",
+    "back": "Acute coronary occlusion produces regional ST elevation with reciprocal change in many cases."
+  },
+  {
+    "id": 128,
+    "chapter": 8,
+    "front": "What is the key clinical point about ST Depression and T-Wave Inversion?",
+    "back": "Horizontal or downsloping ST depression during symptoms can indicate subendocardial ischemia."
+  },
+  {
+    "id": 129,
+    "chapter": 9,
+    "front": "What is the key clinical point about Ultrasound as a Bedside Window?",
+    "back": "Echocardiography uses ultrasound to show cardiac structure, motion, and blood flow."
+  },
+  {
+    "id": 130,
+    "chapter": 9,
+    "front": "What is the key clinical point about Ventricular Structure and Function?",
+    "back": "Ejection fraction is the fraction of end-diastolic left ventricular volume ejected in systole."
+  },
+  {
+    "id": 131,
+    "chapter": 9,
+    "front": "What is the key clinical point about Doppler and Valve Hemodynamics?",
+    "back": "Doppler echocardiography measures the speed and direction of moving blood."
+  },
+  {
+    "id": 132,
+    "chapter": 9,
+    "front": "What is the key clinical point about Hemodynamics at the Bedside?",
+    "back": "Hemodynamic assessment asks how pressure, flow, resistance, and volume interact."
+  },
+  {
+    "id": 133,
+    "chapter": 9,
+    "front": "What is the key clinical point about Pericardial Disease and Tamponade?",
+    "back": "Echocardiography identifies pericardial effusion and can show chamber collapse, respiratory variation, and venous findings that support tamponade physiology."
+  },
+  {
+    "id": 134,
+    "chapter": 9,
+    "front": "What is the key clinical point about Ultrasound Physics in Clinical Practice?",
+    "back": "An ultrasound transducer converts electrical energy into sound waves and returning echoes back into electrical signals."
+  },
+  {
+    "id": 135,
+    "chapter": 9,
+    "front": "What is the key clinical point about Standard Transthoracic Views?",
+    "back": "The parasternal long-axis view displays the left ventricle, septum, posterior wall, mitral valve, aortic valve, left atrium, right ventricular outflow region, and proximal aorta."
+  },
+  {
+    "id": 136,
+    "chapter": 9,
+    "front": "What is the key clinical point about Image Optimization and Artifacts?",
+    "back": "Depth, sector width, focus, gain, dynamic range, and frame rate should be adjusted to the question."
+  },
+  {
+    "id": 137,
+    "chapter": 9,
+    "front": "What is the key clinical point about Left Ventricular Size and Ejection Fraction?",
+    "back": "Left ventricular dimensions can be measured linearly, but volume-based methods better represent irregular geometry."
+  },
+  {
+    "id": 138,
+    "chapter": 9,
+    "front": "What is the key clinical point about Regional Wall Motion?",
+    "back": "Regional analysis divides the left ventricle into segments and grades motion and thickening."
+  },
+  {
+    "id": 139,
+    "chapter": 9,
+    "front": "What is the key clinical point about Myocardial Strain?",
+    "back": "Speckle-tracking software follows natural acoustic markers through the cardiac cycle."
+  },
+  {
+    "id": 140,
+    "chapter": 9,
+    "front": "What is the key clinical point about Right Ventricular Assessment?",
+    "back": "The right ventricle has a complex crescent shape, so one measurement is insufficient."
+  },
+  {
+    "id": 141,
+    "chapter": 9,
+    "front": "What is the key clinical point about Atrial Size and Function?",
+    "back": "Left atrial volume reflects chronic exposure to filling pressure and is indexed to body size."
+  },
+  {
+    "id": 142,
+    "chapter": 9,
+    "front": "What is the key clinical point about Diastolic Function?",
+    "back": "Diastole includes active relaxation, early filling, diastasis, and atrial contraction."
+  },
+  {
+    "id": 143,
+    "chapter": 9,
+    "front": "What is the key clinical point about Stroke Volume and Cardiac Output?",
+    "back": "The left ventricular outflow tract method calculates stroke volume as cross-sectional area multiplied by the velocity-time integral."
+  },
+  {
+    "id": 144,
+    "chapter": 9,
+    "front": "What is the key clinical point about Doppler Pressure Gradients?",
+    "back": "The simplified Bernoulli equation converts velocity into a pressure gradient."
+  },
+  {
+    "id": 145,
+    "chapter": 10,
+    "front": "What is the key clinical point about Choosing the Test That Answers the Question?",
+    "back": "Cardiovascular imaging works best when the clinical question is defined before the test is ordered."
+  },
+  {
+    "id": 146,
+    "chapter": 10,
+    "front": "What is the key clinical point about Cardiac Computed Tomography?",
+    "back": "Computed tomography uses X-rays to create cross-sectional images."
+  },
+  {
+    "id": 147,
+    "chapter": 10,
+    "front": "What is the key clinical point about Cardiac Magnetic Resonance?",
+    "back": "Cardiac magnetic resonance uses a strong magnetic field and radiofrequency signals rather than ionizing radiation."
+  },
+  {
+    "id": 148,
+    "chapter": 10,
+    "front": "What is the key clinical point about Nuclear Cardiology?",
+    "back": "Nuclear imaging uses a small amount of radioactive tracer to show physiology rather than anatomy alone."
+  },
+  {
+    "id": 149,
+    "chapter": 10,
+    "front": "What is the key clinical point about Stress Testing and Ischemia?",
+    "back": "Stress can be produced by exercise or medication."
+  },
+  {
+    "id": 150,
+    "chapter": 10,
+    "front": "What is the key clinical point about Multimodality Integration?",
+    "back": "Imaging findings should be reconciled rather than listed separately."
+  },
+  {
+    "id": 151,
+    "chapter": 10,
+    "front": "What is the key clinical point about Case Study: Anatomy and Physiology Do Not Always Match?",
+    "back": "A 59-year-old woman has exertional chest pressure and an intermediate clinical probability of coronary disease."
+  },
+  {
+    "id": 152,
+    "chapter": 10,
+    "front": "What is the key clinical point about How CT Creates a Cardiac Image?",
+    "back": "An X-ray tube rotates around the patient while detectors measure transmitted photons."
+  },
+  {
+    "id": 153,
+    "chapter": 10,
+    "front": "What is the key clinical point about Coronary Calcium Scoring?",
+    "back": "Calcium scoring identifies pixels meeting density and area criteria and combines them into an Agatston score."
+  },
+  {
+    "id": 154,
+    "chapter": 10,
+    "front": "What is the key clinical point about Coronary CT Angiography Acquisition?",
+    "back": "Before scanning, the team reviews rhythm, rate, blood pressure, kidney function, contrast history, pregnancy status, and ability to follow breath-hold commands."
+  },
+  {
+    "id": 155,
+    "chapter": 10,
+    "front": "What is the key clinical point about Coronary Plaque Characterization?",
+    "back": "CT identifies calcified, noncalcified, and mixed plaque."
+  },
+  {
+    "id": 156,
+    "chapter": 10,
+    "front": "What is the key clinical point about CT-Derived Physiology and Perfusion?",
+    "back": "Fractional flow reserve derived from CT uses computational modeling to estimate pressure loss across coronary disease."
+  },
+  {
+    "id": 157,
+    "chapter": 10,
+    "front": "What is the key clinical point about Aortic and Structural CT?",
+    "back": "CT angiography rapidly evaluates acute aortic dissection, intramural hematoma, penetrating ulcer, aneurysm, branch-vessel compromise, and rupture."
+  },
+  {
+    "id": 158,
+    "chapter": 10,
+    "front": "What is the key clinical point about CT Contrast Safety?",
+    "back": "Iodinated contrast can cause immediate hypersensitivity-like reactions ranging from hives to anaphylaxis."
+  },
+  {
+    "id": 159,
+    "chapter": 10,
+    "front": "What is the key clinical point about Radiation Principles?",
+    "back": "Ionizing radiation can damage DNA, with risk related to dose, age, and tissue sensitivity."
+  },
+  {
+    "id": 160,
+    "chapter": 10,
+    "front": "What is the key clinical point about MRI Signal Formation?",
+    "back": "Hydrogen nuclei align within a magnetic field."
+  },
+  {
+    "id": 161,
+    "chapter": 11,
+    "front": "What is the key clinical point about A Laboratory Result Is Evidence, Not a Diagnosis?",
+    "back": "Cardiovascular biomarkers measure injury, wall stress, inflammation, lipid burden, coagulation, organ function, or treatment effect."
+  },
+  {
+    "id": 162,
+    "chapter": 11,
+    "front": "What is the key clinical point about Cardiac Troponin?",
+    "back": "Cardiac troponin is the preferred biomarker for myocardial injury."
+  },
+  {
+    "id": 163,
+    "chapter": 11,
+    "front": "What is the key clinical point about Natriuretic Peptides?",
+    "back": "B-type natriuretic peptide and N-terminal pro-B-type natriuretic peptide are released in response to myocardial wall stress."
+  },
+  {
+    "id": 164,
+    "chapter": 11,
+    "front": "What is the key clinical point about Lipid and Atherogenic Particle Assessment?",
+    "back": "A standard lipid panel includes total cholesterol, high-density lipoprotein cholesterol, triglycerides, and calculated or measured low-density lipoprotein cholesterol."
+  },
+  {
+    "id": 165,
+    "chapter": 11,
+    "front": "What is the key clinical point about Kidney, Electrolyte, and Metabolic Testing?",
+    "back": "Creatinine and estimated glomerular filtration rate influence drug choice, contrast planning, anticoagulant dosing, and prognosis."
+  },
+  {
+    "id": 166,
+    "chapter": 11,
+    "front": "What is the key clinical point about Coagulation and Antithrombotic Monitoring?",
+    "back": "The international normalized ratio is used to monitor warfarin."
+  },
+  {
+    "id": 167,
+    "chapter": 11,
+    "front": "What is the key clinical point about Inflammation and Risk Markers?",
+    "back": "High-sensitivity C-reactive protein can add risk information in selected prevention settings, but infection and systemic inflammatory disease can raise it."
+  },
+  {
+    "id": 168,
+    "chapter": 11,
+    "front": "What is the key clinical point about Case Study: Troponin Without Automatic Infarction?",
+    "back": "An older patient with pneumonia, rapid atrial fibrillation, and kidney dysfunction has an elevated troponin."
+  },
+  {
+    "id": 169,
+    "chapter": 11,
+    "front": "What is the key clinical point about Pretest Probability and Decision Thresholds?",
+    "back": "Before ordering a test, the clinician should estimate how likely the disease is and decide what result would change care."
+  },
+  {
+    "id": 170,
+    "chapter": 11,
+    "front": "What is the key clinical point about Troponin Assays and the Upper Reference Limit?",
+    "back": "Cardiac troponin I and T assays are not numerically interchangeable."
+  },
+  {
+    "id": 171,
+    "chapter": 11,
+    "front": "What is the key clinical point about Causes of Myocardial Injury?",
+    "back": "Type 1 myocardial infarction results from acute coronary atherothrombosis."
+  },
+  {
+    "id": 172,
+    "chapter": 11,
+    "front": "What is the key clinical point about Natriuretic Peptide Biology?",
+    "back": "Ventricular wall stress stimulates production of a precursor that is cleaved into active BNP and inactive N-terminal fragment."
+  },
+  {
+    "id": 173,
+    "chapter": 11,
+    "front": "What is the key clinical point about Renal Function Beyond Creatinine?",
+    "back": "Serum creatinine reflects muscle production, distribution volume, and kidney elimination."
+  },
+  {
+    "id": 174,
+    "chapter": 11,
+    "front": "What is the key clinical point about Potassium and Magnesium?",
+    "back": "Potassium affects resting membrane potential and conduction."
+  },
+  {
+    "id": 175,
+    "chapter": 11,
+    "front": "What is the key clinical point about Sodium and Volume Status?",
+    "back": "Low sodium in heart failure often reflects water retention driven by neurohormonal activation rather than total body sodium deficiency."
+  },
+  {
+    "id": 176,
+    "chapter": 11,
+    "front": "What is the key clinical point about Blood Count and Iron?",
+    "back": "Anemia reduces oxygen delivery and can worsen angina, dyspnea, tachycardia, and heart failure."
+  },
+  {
+    "id": 177,
+    "chapter": 12,
+    "front": "What is the key clinical point about Atherosclerosis Is a Lifelong Arterial Process?",
+    "back": "Atherosclerosis develops when atherogenic lipoprotein particles enter and remain within susceptible areas of the arterial wall."
+  },
+  {
+    "id": 178,
+    "chapter": 12,
+    "front": "What is the key clinical point about Lipoprotein Biology?",
+    "back": "Cholesterol and triglycerides travel in lipoprotein particles."
+  },
+  {
+    "id": 179,
+    "chapter": 12,
+    "front": "What is the key clinical point about From Fatty Streak to Plaque?",
+    "back": "Retained lipoproteins undergo modification and stimulate inflammatory signaling."
+  },
+  {
+    "id": 180,
+    "chapter": 12,
+    "front": "What is the key clinical point about Coronary Flow and Ischemia?",
+    "back": "Coronary arteries must increase flow when myocardial demand rises."
+  },
+  {
+    "id": 181,
+    "chapter": 12,
+    "front": "What is the key clinical point about Risk Factors and Prevention?",
+    "back": "Major modifiable drivers include atherogenic lipoproteins, smoking, hypertension, diabetes, physical inactivity, poor diet quality, obesity, and inadequate sleep."
+  },
+  {
+    "id": 182,
+    "chapter": 12,
+    "front": "What is the key clinical point about Chronic Versus Acute Coronary Disease?",
+    "back": "Chronic coronary disease may cause predictable exertional symptoms when demand exceeds flow reserve."
+  },
+  {
+    "id": 183,
+    "chapter": 12,
+    "front": "What is the key clinical point about Arterial Sites of Vulnerability?",
+    "back": "Atherosclerosis develops preferentially at branch points and curved segments where flow is disturbed."
+  },
+  {
+    "id": 184,
+    "chapter": 12,
+    "front": "What is the key clinical point about Measuring LDL Cholesterol?",
+    "back": "LDL cholesterol may be calculated or directly measured."
+  },
+  {
+    "id": 185,
+    "chapter": 12,
+    "front": "What is the key clinical point about Familial Hypercholesterolemia?",
+    "back": "Familial hypercholesterolemia causes markedly elevated LDL exposure from birth, commonly through variants affecting the LDL receptor pathway."
+  },
+  {
+    "id": 186,
+    "chapter": 12,
+    "front": "What is the key clinical point about Lipoprotein(a)?",
+    "back": "Lipoprotein(a) concentration is mainly genetic and remains fairly stable."
+  },
+  {
+    "id": 187,
+    "chapter": 12,
+    "front": "What is the key clinical point about Plaque Evolution?",
+    "back": "Macrophages ingest modified lipoprotein through scavenger receptors and become foam cells."
+  },
+  {
+    "id": 188,
+    "chapter": 12,
+    "front": "What is the key clinical point about Plaque Rupture, Erosion, and Thrombosis?",
+    "back": "Plaque rupture exposes the thrombogenic core through a torn fibrous cap."
+  },
+  {
+    "id": 189,
+    "chapter": 12,
+    "front": "What is the key clinical point about Vascular Inflammation?",
+    "back": "Inflammation participates in every stage of atherosclerosis."
+  },
+  {
+    "id": 190,
+    "chapter": 12,
+    "front": "What is the key clinical point about Coronary Anatomy and Flow Reserve?",
+    "back": "At rest, autoregulation allows arterioles to dilate and preserve flow despite a moderate epicardial stenosis."
+  },
+  {
+    "id": 191,
+    "chapter": 12,
+    "front": "What is the key clinical point about Coronary Microvascular Dysfunction?",
+    "back": "The microcirculation determines much of coronary resistance but is not visible on ordinary angiography."
+  },
+  {
+    "id": 192,
+    "chapter": 12,
+    "front": "What is the key clinical point about Vasospastic Disease?",
+    "back": "Epicardial coronary spasm causes transient severe narrowing, often at rest and sometimes with circadian clustering."
+  },
+  {
+    "id": 193,
+    "chapter": 13,
+    "front": "What is the key clinical point about Recognizing the Syndrome?",
+    "back": "Chronic coronary syndrome describes stable manifestations of coronary disease, including exertional angina, prior revascularization, previous myocardial infarction, and known coronary atherosclerosis without an acute event."
+  },
+  {
+    "id": 194,
+    "chapter": 13,
+    "front": "What is the key clinical point about Establishing Clinical Probability?",
+    "back": "Assessment begins with age, symptoms, sex, risk factors, prior disease, examination, and resting electrocardiogram."
+  },
+  {
+    "id": 195,
+    "chapter": 13,
+    "front": "What is the key clinical point about Goals of Treatment?",
+    "back": "Treatment has two goals: reduce cardiovascular events and improve symptoms."
+  },
+  {
+    "id": 196,
+    "chapter": 13,
+    "front": "What is the key clinical point about When Symptoms Persist?",
+    "back": "Persistent symptoms require confirmation of adherence, correct diagnosis, adequate dosing, and the possibility of another mechanism."
+  },
+  {
+    "id": 197,
+    "chapter": 13,
+    "front": "What is the key clinical point about Patient Education and Safety?",
+    "back": "Patients need a clear action plan for new or worsening symptoms."
+  },
+  {
+    "id": 198,
+    "chapter": 13,
+    "front": "What is the key clinical point about The Ischemic Cascade?",
+    "back": "Myocardial ischemia develops when oxygen supply cannot meet demand."
+  },
+  {
+    "id": 199,
+    "chapter": 13,
+    "front": "What is the key clinical point about Taking the Symptom History?",
+    "back": "The clinician should ask about quality, location, radiation, precipitating activity, duration, relief, frequency, and change over time."
+  },
+  {
+    "id": 200,
+    "chapter": 13,
+    "front": "What is the key clinical point about Estimating Disease Likelihood?",
+    "back": "Clinical probability combines symptom type, age, sex, and risk factors."
+  },
+  {
+    "id": 201,
+    "chapter": 13,
+    "front": "What is the key clinical point about Coronary CT Angiography?",
+    "back": "Coronary CT angiography shows the vessel wall and lumen, detects nonobstructive plaque, and excludes important stenosis with high accuracy in suitable patients."
+  },
+  {
+    "id": 202,
+    "chapter": 13,
+    "front": "What is the key clinical point about Exercise Electrocardiography?",
+    "back": "Exercise testing evaluates symptoms, workload, blood pressure, rhythm, and electrocardiographic response."
+  },
+  {
+    "id": 203,
+    "chapter": 13,
+    "front": "What is the key clinical point about Invasive Coronary Angiography?",
+    "back": "Invasive angiography provides high-resolution lumen imaging and permits immediate physiological measurement or intervention."
+  },
+  {
+    "id": 204,
+    "chapter": 13,
+    "front": "What is the key clinical point about Antianginal Therapy?",
+    "back": "Beta blockers reduce heart rate, contractility, and blood pressure."
+  },
+  {
+    "id": 205,
+    "chapter": 13,
+    "front": "What is the key clinical point about Event Prevention?",
+    "back": "Symptom relief and event prevention are separate goals."
+  },
+  {
+    "id": 206,
+    "chapter": 13,
+    "front": "What is the key clinical point about Revascularization in Chronic Disease?",
+    "back": "Percutaneous coronary intervention and bypass surgery can relieve angina when a flow-limiting lesion matches the ischemic territory."
+  },
+  {
+    "id": 207,
+    "chapter": 13,
+    "front": "What is the key clinical point about Ischemia With No Obstructive Coronary Arteries?",
+    "back": "Patients can have genuine ischemic symptoms without a major epicardial stenosis."
+  },
+  {
+    "id": 208,
+    "chapter": 13,
+    "front": "What is the key clinical point about Refractory Angina?",
+    "back": "Refractory angina persists despite medical therapy and when further conventional revascularization is unsuitable."
+  },
+  {
+    "id": 209,
+    "chapter": 14,
+    "front": "What is the key clinical point about A Time-Critical Change in Coronary Blood Flow?",
+    "back": "Acute coronary syndrome includes unstable angina, non-ST-elevation myocardial infarction, and ST-elevation myocardial infarction."
+  },
+  {
+    "id": 210,
+    "chapter": 14,
+    "front": "What is the key clinical point about Immediate Assessment?",
+    "back": "Initial care assesses airway, breathing, circulation, oxygenation, hemodynamic stability, symptoms, and rhythm."
+  },
+  {
+    "id": 211,
+    "chapter": 14,
+    "front": "What is the key clinical point about Myocardial Injury Versus Infarction?",
+    "back": "Troponin above the reference limit indicates myocardial injury."
+  },
+  {
+    "id": 212,
+    "chapter": 14,
+    "front": "What is the key clinical point about Antithrombotic and Lipid Therapy?",
+    "back": "Aspirin and a P2Y12 inhibitor form dual antiplatelet therapy in most acute coronary syndromes, with agent and duration adjusted for invasive strategy, ischemic risk, bleeding risk, need for anticoagulation, and procedural findings."
+  },
+  {
+    "id": 213,
+    "chapter": 14,
+    "front": "What is the key clinical point about Reperfusion and Revascularization?",
+    "back": "ST-elevation myocardial infarction requires rapid restoration of coronary flow, usually by primary percutaneous coronary intervention when it can be delivered promptly."
+  },
+  {
+    "id": 214,
+    "chapter": 14,
+    "front": "What is the key clinical point about Complications?",
+    "back": "Early complications include ventricular arrhythmia, bradyarrhythmia, recurrent ischemia, acute heart failure, cardiogenic shock, pericarditis, and bleeding."
+  },
+  {
+    "id": 215,
+    "chapter": 14,
+    "front": "What is the key clinical point about Recovery and Secondary Prevention?",
+    "back": "Discharge planning includes cardiac rehabilitation, medication education, tobacco cessation, lipid follow-up, blood-pressure and diabetes management, activity guidance, mental-health support, and a plan for recurrent symptoms."
+  },
+  {
+    "id": 216,
+    "chapter": 14,
+    "front": "What is the key clinical point about Coronary Occlusion and Myocardial Necrosis?",
+    "back": "Plaque rupture or erosion exposes thrombogenic material, activating platelets and coagulation."
+  },
+  {
+    "id": 217,
+    "chapter": 14,
+    "front": "What is the key clinical point about Prehospital Care?",
+    "back": "Patients with persistent possible ischemic symptoms should activate emergency medical services rather than drive themselves."
+  },
+  {
+    "id": 218,
+    "chapter": 14,
+    "front": "What is the key clinical point about Emergency Differential Diagnosis?",
+    "back": "Life-threatening alternatives include acute aortic syndrome, pulmonary embolism, tension pneumothorax, esophageal rupture, myocarditis, and pericardial tamponade."
+  },
+  {
+    "id": 219,
+    "chapter": 14,
+    "front": "What is the key clinical point about Electrocardiographic Localization?",
+    "back": "Contiguous lead changes reflect an anatomical territory."
+  },
+  {
+    "id": 220,
+    "chapter": 14,
+    "front": "What is the key clinical point about Troponin Kinetics?",
+    "back": "High-sensitivity assays detect small amounts of cardiac troponin."
+  },
+  {
+    "id": 221,
+    "chapter": 14,
+    "front": "What is the key clinical point about Types of Myocardial Infarction?",
+    "back": "Type 1 infarction results from acute atherothrombosis."
+  },
+  {
+    "id": 222,
+    "chapter": 14,
+    "front": "What is the key clinical point about Risk Stratification in Non-ST-Elevation Syndromes?",
+    "back": "Risk depends on recurrent symptoms, dynamic electrocardiographic change, troponin magnitude and pattern, heart failure, instability, arrhythmia, kidney function, age, diabetes, and prior disease."
+  },
+  {
+    "id": 223,
+    "chapter": 14,
+    "front": "What is the key clinical point about Primary Percutaneous Coronary Intervention?",
+    "back": "Primary PCI identifies the culprit lesion, restores flow, treats the obstruction, and defines the remaining anatomy."
+  },
+  {
+    "id": 224,
+    "chapter": 14,
+    "front": "What is the key clinical point about Fibrinolytic Therapy?",
+    "back": "When timely primary PCI is unavailable for an eligible early ST-elevation presentation, fibrinolysis can dissolve thrombus."
+  },
+  {
+    "id": 225,
+    "chapter": 15,
+    "front": "What is the key clinical point about Why Revascularize??",
+    "back": "Coronary revascularization restores blood flow by percutaneous coronary intervention or coronary artery bypass grafting."
+  },
+  {
+    "id": 226,
+    "chapter": 15,
+    "front": "What is the key clinical point about Percutaneous Coronary Intervention?",
+    "back": "PCI uses a catheter to cross a coronary narrowing, expand it with a balloon, and usually place a drug-eluting stent."
+  },
+  {
+    "id": 227,
+    "chapter": 15,
+    "front": "What is the key clinical point about Coronary Artery Bypass Grafting?",
+    "back": "Bypass surgery creates new routes around obstructed arteries using arterial or venous grafts."
+  },
+  {
+    "id": 228,
+    "chapter": 15,
+    "front": "What is the key clinical point about The Heart-Team Decision?",
+    "back": "When more than one strategy is reasonable, a heart team integrates interventional cardiology, cardiac surgery, imaging, anesthesia, and the patient’s priorities."
+  },
+  {
+    "id": 229,
+    "chapter": 15,
+    "front": "What is the key clinical point about Defining the Goal of Revascularization?",
+    "back": "The clinical goal should be stated before a procedure is chosen."
+  },
+  {
+    "id": 230,
+    "chapter": 15,
+    "front": "What is the key clinical point about Anatomical and Physiological Assessment?",
+    "back": "Coronary angiography defines location, severity, calcification, tortuosity, bifurcation involvement, collateral flow, and distal targets."
+  },
+  {
+    "id": 231,
+    "chapter": 15,
+    "front": "What is the key clinical point about Preparing a Coronary Lesion?",
+    "back": "Successful PCI requires more than placing a stent."
+  },
+  {
+    "id": 232,
+    "chapter": 15,
+    "front": "What is the key clinical point about Drug-Eluting Stents?",
+    "back": "A stent scaffolds the vessel after expansion."
+  },
+  {
+    "id": 233,
+    "chapter": 15,
+    "front": "What is the key clinical point about Complex PCI?",
+    "back": "Bifurcation lesions involve a main vessel and side branch."
+  },
+  {
+    "id": 234,
+    "chapter": 15,
+    "front": "What is the key clinical point about PCI Complications?",
+    "back": "Acute vessel closure can result from dissection, thrombosis, severe spasm, or no-reflow."
+  },
+  {
+    "id": 235,
+    "chapter": 15,
+    "front": "What is the key clinical point about Stent Thrombosis and Restenosis?",
+    "back": "Stent thrombosis may be acute, early, late, or very late."
+  },
+  {
+    "id": 236,
+    "chapter": 15,
+    "front": "What is the key clinical point about Antiplatelet Therapy After PCI?",
+    "back": "Dual antiplatelet therapy combines aspirin with a P2Y12 inhibitor to reduce stent thrombosis and recurrent ischemia."
+  },
+  {
+    "id": 237,
+    "chapter": 15,
+    "front": "What is the key clinical point about Planning Noncardiac Surgery After PCI?",
+    "back": "Surgery soon after stenting creates a conflict between bleeding and stent thrombosis."
+  },
+  {
+    "id": 238,
+    "chapter": 15,
+    "front": "What is the key clinical point about CABG Conduits and Targets?",
+    "back": "Bypass grafts deliver blood beyond obstructive lesions."
+  },
+  {
+    "id": 239,
+    "chapter": 15,
+    "front": "What is the key clinical point about On-Pump and Off-Pump Surgery?",
+    "back": "Conventional CABG uses cardiopulmonary bypass and cardiac arrest to provide a still operative field."
+  },
+  {
+    "id": 240,
+    "chapter": 15,
+    "front": "What is the key clinical point about CABG Complications and Recovery?",
+    "back": "Early complications include bleeding, graft occlusion, myocardial infarction, stroke, kidney injury, infection, atrial fibrillation, respiratory failure, delirium, and wound problems."
+  },
+  {
+    "id": 241,
+    "chapter": 16,
+    "front": "What is the key clinical point about Heart Failure Is a Clinical Syndrome?",
+    "back": "Heart failure means that cardiac function cannot meet the body’s needs without abnormal filling pressure."
+  },
+  {
+    "id": 242,
+    "chapter": 16,
+    "front": "What is the key clinical point about Mechanisms and Remodeling?",
+    "back": "Coronary disease, hypertension, valve disease, cardiomyopathy, arrhythmia, toxins, inflammation, congenital disease, and metabolic illness can initiate heart failure."
+  },
+  {
+    "id": 243,
+    "chapter": 16,
+    "front": "What is the key clinical point about Symptoms and Diagnosis?",
+    "back": "Common symptoms include exertional breathlessness, orthopnea, fatigue, reduced exercise tolerance, edema, abdominal fullness, and weight gain."
+  },
+  {
+    "id": 244,
+    "chapter": 16,
+    "front": "What is the key clinical point about Disease-Modifying Treatment?",
+    "back": "Heart failure with reduced ejection fraction is treated with complementary medication classes that target different mechanisms."
+  },
+  {
+    "id": 245,
+    "chapter": 16,
+    "front": "What is the key clinical point about Devices and Advanced Care?",
+    "back": "An implantable cardioverter-defibrillator reduces sudden-death risk in selected patients with persistently reduced ejection fraction despite appropriate therapy."
+  },
+  {
+    "id": 246,
+    "chapter": 16,
+    "front": "What is the key clinical point about Self-Management and Follow-Up?",
+    "back": "Daily symptom awareness, medication adherence, weight tracking when advised, sodium and fluid guidance, physical activity, vaccination, cardiac rehabilitation, and early reporting of deterioration reduce avoidable crises."
+  },
+  {
+    "id": 247,
+    "chapter": 16,
+    "front": "What is the key clinical point about From Myocardial Injury to Systemic Disease?",
+    "back": "Heart failure begins with an initiating injury or chronic load but becomes a multisystem syndrome."
+  },
+  {
+    "id": 248,
+    "chapter": 16,
+    "front": "What is the key clinical point about Classifying the Syndrome?",
+    "back": "Ejection-fraction categories connect patients to trial evidence, but phenotype also includes cause, chamber geometry, filling pressure, right ventricular function, valve disease, rhythm, exercise capacity, and stage."
+  },
+  {
+    "id": 249,
+    "chapter": 16,
+    "front": "What is the key clinical point about Establishing the Diagnosis?",
+    "back": "Breathlessness and edema are common and nonspecific."
+  },
+  {
+    "id": 250,
+    "chapter": 16,
+    "front": "What is the key clinical point about Natriuretic Peptides and Laboratory Testing?",
+    "back": "Natriuretic peptides are released in response to myocardial wall stress."
+  },
+  {
+    "id": 251,
+    "chapter": 16,
+    "front": "What is the key clinical point about Imaging and Etiologic Workup?",
+    "back": "Echocardiography assesses ventricular size and function, regional motion, valves, filling pressure clues, right-heart performance, and pericardium."
+  },
+  {
+    "id": 252,
+    "chapter": 16,
+    "front": "What is the key clinical point about Congestion and Diuretic Therapy?",
+    "back": "Loop diuretics relieve dyspnea and edema by promoting sodium excretion."
+  },
+  {
+    "id": 253,
+    "chapter": 16,
+    "front": "What is the key clinical point about Renin-Angiotensin and Neprilysin Therapy?",
+    "back": "Angiotensin-receptor neprilysin inhibition combines blockade of angiotensin signaling with preservation of beneficial natriuretic peptides."
+  },
+  {
+    "id": 254,
+    "chapter": 16,
+    "front": "What is the key clinical point about Evidence-Based Beta Blockade?",
+    "back": "Beta blockers reduce adrenergic toxicity, heart rate, arrhythmia, and remodeling."
+  },
+  {
+    "id": 255,
+    "chapter": 16,
+    "front": "What is the key clinical point about Mineralocorticoid Receptor Antagonists?",
+    "back": "Mineralocorticoid blockade reduces sodium retention, fibrosis, hospitalization, and death in eligible reduced-ejection-fraction disease."
+  },
+  {
+    "id": 256,
+    "chapter": 16,
+    "front": "What is the key clinical point about SGLT2 Inhibition?",
+    "back": "Sodium-glucose cotransporter 2 inhibitors reduce heart-failure hospitalization and kidney decline across a wide range of ejection fractions, including in many patients without diabetes."
+  },
+  {
+    "id": 257,
+    "chapter": 17,
+    "front": "What is the key clinical point about Acute Decompensation?",
+    "back": "Acute heart failure is new or worsening congestion, impaired perfusion, or both."
+  },
+  {
+    "id": 258,
+    "chapter": 17,
+    "front": "What is the key clinical point about Initial Stabilization?",
+    "back": "Immediate care addresses oxygenation, ventilation, circulation, rhythm, and the precipitating cause."
+  },
+  {
+    "id": 259,
+    "chapter": 17,
+    "front": "What is the key clinical point about Cardiogenic Shock?",
+    "back": "Cardiogenic shock is inadequate tissue perfusion caused primarily by cardiac failure."
+  },
+  {
+    "id": 260,
+    "chapter": 17,
+    "front": "What is the key clinical point about Mechanical Circulatory Support?",
+    "back": "Temporary support devices can augment flow or oxygenation while the heart recovers, a procedure is performed, or a longer-term decision is made."
+  },
+  {
+    "id": 261,
+    "chapter": 17,
+    "front": "What is the key clinical point about Escalation and Goals?",
+    "back": "Support without a goal can prolong harm."
+  },
+  {
+    "id": 262,
+    "chapter": 17,
+    "front": "What is the key clinical point about Acute Heart Failure Phenotypes?",
+    "back": "Acute heart failure is a syndrome rather than one mechanism."
+  },
+  {
+    "id": 263,
+    "chapter": 17,
+    "front": "What is the key clinical point about Diagnostic Evaluation?",
+    "back": "History establishes tempo, baseline weight and function, medication access, dietary change, chest pain, infection, arrhythmia, substance use, and recent procedures."
+  },
+  {
+    "id": 264,
+    "chapter": 17,
+    "front": "What is the key clinical point about Finding the Precipitating Cause?",
+    "back": "Treatment will fail if the trigger persists."
+  },
+  {
+    "id": 265,
+    "chapter": 17,
+    "front": "What is the key clinical point about Respiratory Support?",
+    "back": "Supplemental oxygen treats hypoxemia, not breathlessness by itself."
+  },
+  {
+    "id": 266,
+    "chapter": 17,
+    "front": "What is the key clinical point about Decongestion?",
+    "back": "Intravenous loop diuretics are first-line therapy for volume overload."
+  },
+  {
+    "id": 267,
+    "chapter": 17,
+    "front": "What is the key clinical point about Vasodilators and Blood Pressure?",
+    "back": "Vasodilators reduce venous and arterial tone, lowering filling pressure and afterload."
+  },
+  {
+    "id": 268,
+    "chapter": 17,
+    "front": "What is the key clinical point about Defining Cardiogenic Shock?",
+    "back": "Shock is inadequate tissue oxygen delivery caused by cardiac pump failure."
+  },
+  {
+    "id": 269,
+    "chapter": 17,
+    "front": "What is the key clinical point about Invasive Hemodynamics?",
+    "back": "A pulmonary artery catheter measures right atrial, pulmonary artery, and wedge pressures, cardiac output, and mixed venous oxygen saturation."
+  },
+  {
+    "id": 270,
+    "chapter": 17,
+    "front": "What is the key clinical point about Vasoactive Medicines?",
+    "back": "Norepinephrine commonly supports arterial pressure because it provides strong vasoconstriction with some cardiac stimulation."
+  },
+  {
+    "id": 271,
+    "chapter": 17,
+    "front": "What is the key clinical point about Infarction-Related Shock?",
+    "back": "Rapid revascularization of the culprit coronary artery is central."
+  },
+  {
+    "id": 272,
+    "chapter": 17,
+    "front": "What is the key clinical point about Temporary Mechanical Support?",
+    "back": "An intra-aortic balloon pump inflates during diastole and deflates before systole, augmenting coronary perfusion and modestly reducing afterload."
+  },
+  {
+    "id": 273,
+    "chapter": 18,
+    "front": "What is the key clinical point about Classifying Myocardial Disease?",
+    "back": "Cardiomyopathy is disease of the heart muscle that is not explained solely by coronary disease, hypertension, valve disease, or congenital loading conditions."
+  },
+  {
+    "id": 274,
+    "chapter": 18,
+    "front": "What is the key clinical point about Dilated Cardiomyopathy?",
+    "back": "Dilated cardiomyopathy features ventricular enlargement and systolic dysfunction."
+  },
+  {
+    "id": 275,
+    "chapter": 18,
+    "front": "What is the key clinical point about Hypertrophic Cardiomyopathy?",
+    "back": "Hypertrophic cardiomyopathy commonly results from inherited sarcomere variants."
+  },
+  {
+    "id": 276,
+    "chapter": 18,
+    "front": "What is the key clinical point about Restrictive and Infiltrative Disease?",
+    "back": "Restrictive physiology occurs when stiff ventricles fill poorly despite relatively preserved cavity size."
+  },
+  {
+    "id": 277,
+    "chapter": 18,
+    "front": "What is the key clinical point about Myocarditis?",
+    "back": "Myocarditis is inflammatory injury of the myocardium."
+  },
+  {
+    "id": 278,
+    "chapter": 18,
+    "front": "What is the key clinical point about A Phenotype-First Approach?",
+    "back": "The starting point is the observed phenotype: ventricular dilation, wall thickening, restrictive filling, excessive trabeculation, right ventricular disease, scar, conduction block, or arrhythmia."
+  },
+  {
+    "id": 279,
+    "chapter": 18,
+    "front": "What is the key clinical point about Clinical Evaluation?",
+    "back": "A three-generation pedigree records heart failure, transplantation, sudden death, unexplained accidents, seizures that may have been syncope, pacemakers, defibrillators, stroke, and skeletal muscle disease."
+  },
+  {
+    "id": 280,
+    "chapter": 18,
+    "front": "What is the key clinical point about Genetic Testing and Family Screening?",
+    "back": "Genetic testing is most informative when a clear phenotype is present and the tested genes have a validated relationship to it."
+  },
+  {
+    "id": 281,
+    "chapter": 18,
+    "front": "What is the key clinical point about Dilated Cardiomyopathy in Depth?",
+    "back": "Dilated cardiomyopathy produces systolic dysfunction with ventricular enlargement that is not fully explained by loading or coronary disease."
+  },
+  {
+    "id": 282,
+    "chapter": 18,
+    "front": "What is the key clinical point about Peripartum Cardiomyopathy?",
+    "back": "Peripartum cardiomyopathy is systolic dysfunction appearing toward the end of pregnancy or in the months after delivery when another cause is not found."
+  },
+  {
+    "id": 283,
+    "chapter": 18,
+    "front": "What is the key clinical point about Hypertrophic Cardiomyopathy Mechanisms?",
+    "back": "Hypertrophic cardiomyopathy often results from sarcomere dysfunction, abnormal energetic use, myocyte disarray, microvascular ischemia, and fibrosis."
+  },
+  {
+    "id": 284,
+    "chapter": 18,
+    "front": "What is the key clinical point about Hypertrophic Cardiomyopathy Treatment?",
+    "back": "Beta blockers reduce heart rate and contractility and are common initial therapy for obstructive symptoms."
+  },
+  {
+    "id": 285,
+    "chapter": 18,
+    "front": "What is the key clinical point about Sudden-Death Risk in Cardiomyopathy?",
+    "back": "Risk assessment integrates previous arrest or sustained ventricular arrhythmia, unexplained syncope, family history, ventricular thickness and function, scar, apical aneurysm, arrhythmia monitoring, genotype, and disease-specific features."
+  },
+  {
+    "id": 286,
+    "chapter": 18,
+    "front": "What is the key clinical point about Arrhythmogenic Cardiomyopathy?",
+    "back": "Arrhythmogenic cardiomyopathy is characterized by myocardial injury and fibrosis that create ventricular arrhythmia and dysfunction."
+  },
+  {
+    "id": 287,
+    "chapter": 18,
+    "front": "What is the key clinical point about Restrictive Physiology?",
+    "back": "Restriction means impaired ventricular filling from a stiff myocardium or endocardium."
+  },
+  {
+    "id": 288,
+    "chapter": 18,
+    "front": "What is the key clinical point about Transthyretin Amyloid Cardiomyopathy?",
+    "back": "Transthyretin amyloid may result from an inherited variant or age-related deposition of otherwise normal protein."
+  },
+  {
+    "id": 289,
+    "chapter": 19,
+    "front": "What is the key clinical point about Atrial Fibrillation?",
+    "back": "Atrial fibrillation produces disorganized atrial activation and usually an irregular ventricular response."
+  },
+  {
+    "id": 290,
+    "chapter": 19,
+    "front": "What is the key clinical point about Rate and Rhythm Strategies?",
+    "back": "Rate control uses medicines that slow atrioventricular nodal conduction."
+  },
+  {
+    "id": 291,
+    "chapter": 19,
+    "front": "What is the key clinical point about Stroke Prevention?",
+    "back": "Atrial contraction loss and appendage stasis allow thrombus formation."
+  },
+  {
+    "id": 292,
+    "chapter": 19,
+    "front": "What is the key clinical point about Normal Impulse Formation and Re-Entry?",
+    "back": "The sinus node normally initiates atrial depolarization, and the atrioventricular node delays conduction before the impulse enters the His-Purkinje system."
+  },
+  {
+    "id": 293,
+    "chapter": 19,
+    "front": "What is the key clinical point about Evaluating a Narrow-Complex Tachycardia?",
+    "back": "The first step is assessment of blood pressure, perfusion, chest discomfort, heart failure, consciousness, and oxygenation."
+  },
+  {
+    "id": 294,
+    "chapter": 19,
+    "front": "What is the key clinical point about Atrioventricular Nodal Re-Entrant Tachycardia?",
+    "back": "Atrioventricular nodal re-entrant tachycardia uses functionally distinct pathways near or within the atrioventricular node."
+  },
+  {
+    "id": 295,
+    "chapter": 19,
+    "front": "What is the key clinical point about Accessory Pathways and Atrioventricular Re-Entry?",
+    "back": "An accessory pathway electrically connects atrium and ventricle outside the atrioventricular node."
+  },
+  {
+    "id": 296,
+    "chapter": 19,
+    "front": "What is the key clinical point about Focal and Multifocal Atrial Tachycardia?",
+    "back": "Focal atrial tachycardia arises from one atrial site and may reflect automaticity, triggered activity, or micro-re-entry."
+  },
+  {
+    "id": 297,
+    "chapter": 19,
+    "front": "What is the key clinical point about Atrial Flutter?",
+    "back": "Typical atrial flutter is a macro-re-entry circuit in the right atrium that travels through the cavotricuspid isthmus."
+  },
+  {
+    "id": 298,
+    "chapter": 19,
+    "front": "What is the key clinical point about Atrial Fibrillation Mechanisms and Progression?",
+    "back": "Ectopic impulses, often arising near the pulmonary veins, can initiate atrial fibrillation."
+  },
+  {
+    "id": 299,
+    "chapter": 19,
+    "front": "What is the key clinical point about Initial Atrial Fibrillation Assessment?",
+    "back": "The evaluation documents rhythm duration when possible, symptom burden, stroke and bleeding risk, heart failure, valve disease, thyroid status, kidney and liver function, alcohol exposure, sleep apnea, obesity, hypertension, and medication triggers."
+  },
+  {
+    "id": 300,
+    "chapter": 19,
+    "front": "What is the key clinical point about Rate Control in Detail?",
+    "back": "Rate control reduces symptoms and prevents persistent rapid ventricular activation."
+  },
+  {
+    "id": 301,
+    "chapter": 19,
+    "front": "What is the key clinical point about Rhythm Control in Detail?",
+    "back": "Rhythm control aims to restore and maintain sinus rhythm."
+  },
+  {
+    "id": 302,
+    "chapter": 19,
+    "front": "What is the key clinical point about Risk-Factor Modification?",
+    "back": "Rhythm treatment works better when the atrial substrate is addressed."
+  },
+  {
+    "id": 303,
+    "chapter": 19,
+    "front": "What is the key clinical point about Stroke-Risk Assessment?",
+    "back": "Stroke risk is estimated from clinical factors such as age, previous stroke or systemic embolism, heart failure, hypertension, diabetes, vascular disease, and sex-related risk context."
+  },
+  {
+    "id": 304,
+    "chapter": 19,
+    "front": "What is the key clinical point about Choosing and Managing Anticoagulation?",
+    "back": "Direct oral anticoagulants have predictable effects and avoid routine intensity testing, but correct dosing is essential."
+  },
+  {
+    "id": 305,
+    "chapter": 20,
+    "front": "What is the key clinical point about Ventricular Arrhythmia?",
+    "back": "Premature ventricular complexes may be benign or may signal structural disease, electrolyte disturbance, ischemia, medication effect, or an inherited syndrome."
+  },
+  {
+    "id": 306,
+    "chapter": 20,
+    "front": "What is the key clinical point about Reversible Causes and Substrate?",
+    "back": "Evaluation addresses ischemia, potassium and magnesium disturbance, hypoxia, acid-base disorder, drug toxicity, heart failure, scar, and cardiomyopathy."
+  },
+  {
+    "id": 307,
+    "chapter": 20,
+    "front": "What is the key clinical point about Inherited Electrical Syndromes?",
+    "back": "Long QT syndrome, Brugada syndrome, catecholaminergic polymorphic ventricular tachycardia, and other channelopathies can cause syncope or sudden death without major structural abnormality."
+  },
+  {
+    "id": 308,
+    "chapter": 20,
+    "front": "What is the key clinical point about Sudden-Death Prevention?",
+    "back": "Defibrillators terminate life-threatening ventricular tachyarrhythmias but do not prevent every arrhythmia or treat the underlying disease."
+  },
+  {
+    "id": 309,
+    "chapter": 20,
+    "front": "What is the key clinical point about Ventricular Ectopy and Nonsustained Tachycardia?",
+    "back": "Premature ventricular complexes are common in healthy people and may increase with caffeine, alcohol, sleep loss, stimulants, or acute illness."
+  },
+  {
+    "id": 310,
+    "chapter": 20,
+    "front": "What is the key clinical point about Monomorphic and Polymorphic Ventricular Tachycardia?",
+    "back": "Monomorphic ventricular tachycardia has a stable QRS shape and often reflects re-entry through scar."
+  },
+  {
+    "id": 311,
+    "chapter": 20,
+    "front": "What is the key clinical point about Acute Management?",
+    "back": "Pulseless ventricular tachycardia and ventricular fibrillation require immediate unsynchronized defibrillation, high-quality chest compressions, and treatment of reversible causes."
+  },
+  {
+    "id": 312,
+    "chapter": 20,
+    "front": "What is the key clinical point about Identifying the Substrate?",
+    "back": "A trigger may be reversible without being the whole explanation."
+  },
+  {
+    "id": 313,
+    "chapter": 20,
+    "front": "What is the key clinical point about Ventricular Tachycardia Ablation?",
+    "back": "Catheter ablation maps critical arrhythmia tissue and interrupts it with energy."
+  },
+  {
+    "id": 314,
+    "chapter": 20,
+    "front": "What is the key clinical point about Electrical Storm?",
+    "back": "Electrical storm is repeated sustained ventricular arrhythmia or defibrillator therapy over a short period."
+  },
+  {
+    "id": 315,
+    "chapter": 20,
+    "front": "What is the key clinical point about Long QT Syndrome?",
+    "back": "Long QT syndrome delays ventricular repolarization and predisposes to torsades de pointes."
+  },
+  {
+    "id": 316,
+    "chapter": 20,
+    "front": "What is the key clinical point about Brugada Syndrome?",
+    "back": "Brugada syndrome is associated with a characteristic right-precordial electrocardiographic pattern and ventricular fibrillation risk."
+  },
+  {
+    "id": 317,
+    "chapter": 20,
+    "front": "What is the key clinical point about Catecholaminergic Polymorphic Ventricular Tachycardia?",
+    "back": "Catecholaminergic polymorphic ventricular tachycardia usually occurs during exercise or emotional stress in a structurally normal heart with a normal resting tracing."
+  },
+  {
+    "id": 318,
+    "chapter": 20,
+    "front": "What is the key clinical point about Inherited Cardiomyopathy?",
+    "back": "Arrhythmogenic cardiomyopathy can affect the right, left, or both ventricles."
+  },
+  {
+    "id": 319,
+    "chapter": 20,
+    "front": "What is the key clinical point about Evaluation After Sudden Cardiac Arrest?",
+    "back": "After resuscitation, post-arrest care and cause-finding occur together."
+  },
+  {
+    "id": 320,
+    "chapter": 20,
+    "front": "What is the key clinical point about Family Evaluation?",
+    "back": "After unexplained young death, clinicians should review the circumstances, emergency record, autopsy, toxicology, and stored tissue."
+  },
+  {
+    "id": 321,
+    "chapter": 21,
+    "front": "What is the key clinical point about Pacemakers?",
+    "back": "Pacemakers treat symptomatic bradycardia and selected conduction disease by sensing intrinsic activity and delivering impulses when needed."
+  },
+  {
+    "id": 322,
+    "chapter": 21,
+    "front": "What is the key clinical point about Implantable Defibrillators and Resynchronization?",
+    "back": "An implantable cardioverter-defibrillator detects and treats ventricular tachycardia or fibrillation."
+  },
+  {
+    "id": 323,
+    "chapter": 21,
+    "front": "What is the key clinical point about Catheter Ablation?",
+    "back": "Electrophysiology study maps electrical activation and arrhythmia circuits."
+  },
+  {
+    "id": 324,
+    "chapter": 21,
+    "front": "What is the key clinical point about Device Follow-Up and Shared Decisions?",
+    "back": "Patients need an identification card, wound instructions, activity guidance, and a plan for electromagnetic interference and MRI."
+  },
+  {
+    "id": 325,
+    "chapter": 21,
+    "front": "What is the key clinical point about Components of a Cardiac Implantable Electronic Device?",
+    "back": "A conventional transvenous system contains a pulse generator and one or more leads."
+  },
+  {
+    "id": 326,
+    "chapter": 21,
+    "front": "What is the key clinical point about Pacing Indications?",
+    "back": "Pacemaker decisions connect symptoms to bradycardia or conduction failure."
+  },
+  {
+    "id": 327,
+    "chapter": 21,
+    "front": "What is the key clinical point about Selecting a Pacing Mode?",
+    "back": "Device selection considers whether sinus rhythm is present, whether atrioventricular synchrony can be preserved, how often ventricular pacing is expected, and whether ventricular function is vulnerable."
+  },
+  {
+    "id": 328,
+    "chapter": 21,
+    "front": "What is the key clinical point about Pacemaker Programming?",
+    "back": "A pacing code describes the chamber paced, chamber sensed, response to sensing, rate modulation, and multisite function."
+  },
+  {
+    "id": 329,
+    "chapter": 21,
+    "front": "What is the key clinical point about Implantation and Early Complications?",
+    "back": "Transvenous implantation usually uses venous access beneath the clavicle, a generator pocket in the chest, and fluoroscopic lead placement."
+  },
+  {
+    "id": 330,
+    "chapter": 21,
+    "front": "What is the key clinical point about Device Infection and Lead Extraction?",
+    "back": "Infection may involve the pocket, leads, heart valves, or bloodstream."
+  },
+  {
+    "id": 331,
+    "chapter": 21,
+    "front": "What is the key clinical point about Device Interrogation?",
+    "back": "Interrogation reads battery status, lead impedance, sensed signal amplitude, pacing threshold, stored rhythm episodes, and delivered therapies."
+  },
+  {
+    "id": 332,
+    "chapter": 21,
+    "front": "What is the key clinical point about Pacemaker Troubleshooting?",
+    "back": "Failure to pace means an expected pacing output is absent."
+  },
+  {
+    "id": 333,
+    "chapter": 21,
+    "front": "What is the key clinical point about Defibrillator Detection and Therapy?",
+    "back": "An implantable defibrillator classifies rapid ventricular rhythms using rate zones, duration, morphology, onset, and stability."
+  },
+  {
+    "id": 334,
+    "chapter": 21,
+    "front": "What is the key clinical point about Cardiac Resynchronization Therapy?",
+    "back": "Electrical conduction delay can cause the ventricular walls to contract at different times, reducing forward output and worsening mitral regurgitation."
+  },
+  {
+    "id": 335,
+    "chapter": 21,
+    "front": "What is the key clinical point about Electrophysiology Study?",
+    "back": "An electrophysiology study places recording and pacing catheters inside the heart."
+  },
+  {
+    "id": 336,
+    "chapter": 22,
+    "front": "What is the key clinical point about A Bedside Framework for Valve Disease?",
+    "back": "The four cardiac valves direct blood through the heart while keeping pressure and volume work efficient."
+  },
+  {
+    "id": 337,
+    "chapter": 22,
+    "front": "What is the key clinical point about History and Physical Examination?",
+    "back": "Exertional dyspnea, reduced stamina, chest discomfort, presyncope, syncope, palpitations, orthopnea, edema, and embolic symptoms may reveal important valve disease."
+  },
+  {
+    "id": 338,
+    "chapter": 22,
+    "front": "What is the key clinical point about Echocardiographic Assessment?",
+    "back": "Transthoracic echocardiography is the main first test."
+  },
+  {
+    "id": 339,
+    "chapter": 22,
+    "front": "What is the key clinical point about Aortic Stenosis?",
+    "back": "Aortic stenosis in adults most often results from progressive calcific disease, a congenital bicuspid valve, or previous rheumatic disease."
+  },
+  {
+    "id": 340,
+    "chapter": 22,
+    "front": "What is the key clinical point about Aortic Regurgitation?",
+    "back": "Aortic regurgitation may arise from cusp disease, enlargement of the aortic root, or both."
+  },
+  {
+    "id": 341,
+    "chapter": 22,
+    "front": "What is the key clinical point about Mitral Stenosis?",
+    "back": "Rheumatic disease remains the classic cause of mitral stenosis, although severe annular calcification and congenital abnormalities can also obstruct inflow."
+  },
+  {
+    "id": 342,
+    "chapter": 22,
+    "front": "What is the key clinical point about Primary and Secondary Mitral Regurgitation?",
+    "back": "Primary mitral regurgitation originates in the valve apparatus."
+  },
+  {
+    "id": 343,
+    "chapter": 22,
+    "front": "What is the key clinical point about Tricuspid and Pulmonic Valve Disease?",
+    "back": "Tricuspid regurgitation is often secondary to right ventricular or annular enlargement caused by pulmonary hypertension, left-sided valve disease, atrial fibrillation, or right ventricular disease."
+  },
+  {
+    "id": 344,
+    "chapter": 22,
+    "front": "What is the key clinical point about Prosthetic Valves?",
+    "back": "Mechanical valves are durable but require lifelong anticoagulation with a vitamin K antagonist."
+  },
+  {
+    "id": 345,
+    "chapter": 22,
+    "front": "What is the key clinical point about Structural Heart Interventions?",
+    "back": "Structural heart medicine treats valve and noncoronary cardiac abnormalities through catheter-based procedures."
+  },
+  {
+    "id": 346,
+    "chapter": 22,
+    "front": "What is the key clinical point about Endocarditis Prevention and Long-Term Care?",
+    "back": "Good oral health reduces episodes of bacteremia arising from daily activities."
+  },
+  {
+    "id": 347,
+    "chapter": 22,
+    "front": "What is the key clinical point about Flow Dependence of Valve Measurements?",
+    "back": "Valve gradients rise with the square of velocity."
+  },
+  {
+    "id": 348,
+    "chapter": 22,
+    "front": "What is the key clinical point about Aortic Stenosis Phenotypes?",
+    "back": "High-gradient severe stenosis is usually straightforward when velocity, mean gradient, and valve area agree."
+  },
+  {
+    "id": 349,
+    "chapter": 22,
+    "front": "What is the key clinical point about Timing Aortic Valve Replacement?",
+    "back": "Symptoms attributable to severe stenosis strongly support replacement."
+  },
+  {
+    "id": 350,
+    "chapter": 22,
+    "front": "What is the key clinical point about Transcatheter Aortic Valve Planning?",
+    "back": "CT measures annular area and perimeter, root dimensions, coronary heights, calcium distribution, and access vessels."
+  },
+  {
+    "id": 351,
+    "chapter": 23,
+    "front": "What is the key clinical point about The Pericardium in Health and Disease?",
+    "back": "The pericardium is a thin, double-layered sac surrounding the heart."
+  },
+  {
+    "id": 352,
+    "chapter": 23,
+    "front": "What is the key clinical point about Acute Pericarditis?",
+    "back": "Acute pericarditis may follow a viral illness or remain idiopathic."
+  },
+  {
+    "id": 353,
+    "chapter": 23,
+    "front": "What is the key clinical point about Recurrent Pericarditis?",
+    "back": "Recurrence may appear after a symptom-free interval."
+  },
+  {
+    "id": 354,
+    "chapter": 23,
+    "front": "What is the key clinical point about Pericardial Effusion and Cardiac Tamponade?",
+    "back": "An effusion may be a small incidental finding or a sign of life-threatening disease."
+  },
+  {
+    "id": 355,
+    "chapter": 23,
+    "front": "What is the key clinical point about Constrictive Pericarditis?",
+    "back": "Constrictive pericarditis occurs when a rigid or inflamed pericardium prevents normal diastolic expansion."
+  },
+  {
+    "id": 356,
+    "chapter": 23,
+    "front": "What is the key clinical point about Infective Endocarditis?",
+    "back": "Infective endocarditis is infection of the endocardial surface, usually a valve or implanted cardiac material."
+  },
+  {
+    "id": 357,
+    "chapter": 23,
+    "front": "What is the key clinical point about Antimicrobial and Surgical Management?",
+    "back": "Therapy uses prolonged bactericidal antibiotics chosen for the organism, valve type, susceptibility, kidney function, allergy history, and presence of implanted material."
+  },
+  {
+    "id": 358,
+    "chapter": 23,
+    "front": "What is the key clinical point about Culture-Negative Endocarditis and Noninfectious Vegetations?",
+    "back": "Cultures may be negative because antibiotics were given first, the organism requires special culture conditions, or the lesion is not infectious."
+  },
+  {
+    "id": 359,
+    "chapter": 23,
+    "front": "What is the key clinical point about Cardiac Masses: A Diagnostic Framework?",
+    "back": "A cardiac mass may be thrombus, vegetation, tumor, normal tissue, or imaging artifact."
+  },
+  {
+    "id": 360,
+    "chapter": 23,
+    "front": "What is the key clinical point about Thrombus?",
+    "back": "Thrombus is the most common pathologic cardiac mass."
+  },
+  {
+    "id": 361,
+    "chapter": 23,
+    "front": "What is the key clinical point about Pericardial Fluid Analysis?",
+    "back": "Fluid is drained for hemodynamic treatment or diagnostic value, not merely because an effusion exists."
+  },
+  {
+    "id": 362,
+    "chapter": 23,
+    "front": "What is the key clinical point about Effusive-Constrictive Pericarditis?",
+    "back": "In effusive-constrictive disease, elevated right-sided pressure persists after pericardial fluid is drained because the visceral pericardium or ongoing inflammation restricts filling."
+  },
+  {
+    "id": 363,
+    "chapter": 23,
+    "front": "What is the key clinical point about Tuberculous and Purulent Pericarditis?",
+    "back": "Tuberculosis is a major cause of pericardial disease in endemic and immunocompromised populations."
+  },
+  {
+    "id": 364,
+    "chapter": 23,
+    "front": "What is the key clinical point about Post-Cardiac Injury Syndromes?",
+    "back": "Pericarditis can follow myocardial infarction, cardiac surgery, catheter ablation, pacemaker implantation, or trauma."
+  },
+  {
+    "id": 365,
+    "chapter": 23,
+    "front": "What is the key clinical point about Endocarditis Microbiology?",
+    "back": "Staphylococci, streptococci, and enterococci cause most cases, but epidemiology varies with valve type, healthcare exposure, injection drug use, and geography."
+  },
+  {
+    "id": 366,
+    "chapter": 24,
+    "front": "What is the key clinical point about A Lifelong Specialty?",
+    "back": "Congenital heart disease begins before birth, but it is not confined to childhood."
+  },
+  {
+    "id": 367,
+    "chapter": 24,
+    "front": "What is the key clinical point about Transition From Pediatric to Adult Care?",
+    "back": "Transition is a planned process, not a single transfer appointment."
+  },
+  {
+    "id": 368,
+    "chapter": 24,
+    "front": "What is the key clinical point about Septal Defects and Shunt Physiology?",
+    "back": "An atrial septal defect permits flow between the atria."
+  },
+  {
+    "id": 369,
+    "chapter": 24,
+    "front": "What is the key clinical point about Eisenmenger Syndrome?",
+    "back": "An uncorrected large systemic-to-pulmonary shunt can progressively damage the pulmonary vasculature."
+  },
+  {
+    "id": 370,
+    "chapter": 24,
+    "front": "What is the key clinical point about Left-Sided Obstructive and Aortic Lesions?",
+    "back": "Coarctation of the aorta is a narrowing usually near the ductal region."
+  },
+  {
+    "id": 371,
+    "chapter": 24,
+    "front": "What is the key clinical point about Tetralogy of Fallot?",
+    "back": "Tetralogy of Fallot combines a ventricular septal defect, right ventricular outflow obstruction, an overriding aorta, and right ventricular hypertrophy."
+  },
+  {
+    "id": 372,
+    "chapter": 24,
+    "front": "What is the key clinical point about Transposition and Systemic Right Ventricles?",
+    "back": "In complete transposition, the aorta arises from the right ventricle and the pulmonary artery from the left."
+  },
+  {
+    "id": 373,
+    "chapter": 24,
+    "front": "What is the key clinical point about Fontan Circulation?",
+    "back": "When only one ventricle can support the circulation, staged operations may direct systemic venous blood to the pulmonary arteries without a subpulmonary ventricle."
+  },
+  {
+    "id": 374,
+    "chapter": 24,
+    "front": "What is the key clinical point about Arrhythmia and Sudden Death?",
+    "back": "Surgical scars, chamber enlargement, abnormal conduction tissue, pressure load, and ventricular fibrosis create arrhythmia substrates."
+  },
+  {
+    "id": 375,
+    "chapter": 24,
+    "front": "What is the key clinical point about Endocarditis, Exercise, and Noncardiac Care?",
+    "back": "Endocarditis risk is highest with prior endocarditis, prosthetic material in selected settings, cyanotic lesions, and certain residual defects."
+  },
+  {
+    "id": 376,
+    "chapter": 24,
+    "front": "What is the key clinical point about Preconception Assessment?",
+    "back": "Pregnancy increases blood volume, heart rate, stroke volume, and cardiac output."
+  },
+  {
+    "id": 377,
+    "chapter": 24,
+    "front": "What is the key clinical point about Medication and Imaging During Pregnancy?",
+    "back": "Every medicine should be reviewed for maternal necessity and fetal risk."
+  },
+  {
+    "id": 378,
+    "chapter": 24,
+    "front": "What is the key clinical point about Common Cardiovascular Problems in Pregnancy?",
+    "back": "Hypertensive disorders range from chronic hypertension to preeclampsia."
+  },
+  {
+    "id": 379,
+    "chapter": 24,
+    "front": "What is the key clinical point about Delivery and Postpartum Planning?",
+    "back": "The delivery plan should name the location, mode and timing of delivery, monitoring, anesthesia, anticoagulation strategy, device considerations, fluid approach, and response to deterioration."
+  },
+  {
+    "id": 380,
+    "chapter": 24,
+    "front": "What is the key clinical point about Pulmonary Valve and Right Ventricular Outflow Lesions?",
+    "back": "Congenital pulmonary stenosis may occur at the valve, below it, or above it."
+  },
+  {
+    "id": 381,
+    "chapter": 25,
+    "front": "What is the key clinical point about Why Blood Pressure Matters?",
+    "back": "Blood pressure is the force generated as the heart moves blood through the arterial system."
+  },
+  {
+    "id": 382,
+    "chapter": 25,
+    "front": "What is the key clinical point about Confirming the Diagnosis?",
+    "back": "Persistent hypertension is usually confirmed with measurements on more than one occasion and, when available, readings outside the clinic."
+  },
+  {
+    "id": 383,
+    "chapter": 25,
+    "front": "What is the key clinical point about Primary and Secondary Hypertension?",
+    "back": "Most adult hypertension is primary, arising from interacting genetic, renal, neural, vascular, environmental, and behavioral influences."
+  },
+  {
+    "id": 384,
+    "chapter": 25,
+    "front": "What is the key clinical point about Lifestyle Treatment?",
+    "back": "Lifestyle treatment is foundational whether or not medicine is prescribed."
+  },
+  {
+    "id": 385,
+    "chapter": 25,
+    "front": "What is the key clinical point about Pharmacologic Treatment?",
+    "back": "Drug choice depends on pressure level, cardiovascular risk, age, kidney function, electrolytes, pregnancy potential, comorbid disease, side effects, and patient preference."
+  },
+  {
+    "id": 386,
+    "chapter": 25,
+    "front": "What is the key clinical point about Resistant Hypertension?",
+    "back": "Apparent resistant hypertension means pressure remains above goal despite an appropriate multidrug regimen or requires many drugs to control."
+  },
+  {
+    "id": 387,
+    "chapter": 25,
+    "front": "What is the key clinical point about Hypertensive Urgency and Emergency?",
+    "back": "Severely elevated pressure alone does not define an emergency."
+  },
+  {
+    "id": 388,
+    "chapter": 25,
+    "front": "What is the key clinical point about Special Populations and Long-Term Care?",
+    "back": "Older adults often gain substantial benefit from treatment, but orthostatic symptoms, frailty, falls, kidney function, and treatment burden require attention."
+  },
+  {
+    "id": 389,
+    "chapter": 25,
+    "front": "What is the key clinical point about Short-Term and Long-Term Regulation?",
+    "back": "Baroreceptors in the carotid sinus and aortic arch sense stretch and rapidly adjust sympathetic and parasympathetic activity."
+  },
+  {
+    "id": 390,
+    "chapter": 25,
+    "front": "What is the key clinical point about Arterial Stiffness and Pulse Pressure?",
+    "back": "Elastic arteries expand during systole and recoil during diastole."
+  },
+  {
+    "id": 391,
+    "chapter": 25,
+    "front": "What is the key clinical point about Automated Office Measurement?",
+    "back": "Automated devices can obtain several readings while the patient rests alone, reducing conversation and observer effects."
+  },
+  {
+    "id": 392,
+    "chapter": 25,
+    "front": "What is the key clinical point about Target-Organ Injury?",
+    "back": "Hypertension causes left ventricular hypertrophy, diastolic dysfunction, atrial enlargement, heart failure, coronary disease, aortic disease, stroke, cognitive injury, retinopathy, albuminuria, kidney decline, and peripheral arterial disease."
+  },
+  {
+    "id": 393,
+    "chapter": 25,
+    "front": "What is the key clinical point about Primary Aldosteronism?",
+    "back": "Autonomous aldosterone production causes sodium retention, potassium loss, vascular injury, and disproportionate cardiovascular risk."
+  },
+  {
+    "id": 394,
+    "chapter": 25,
+    "front": "What is the key clinical point about Renovascular Hypertension?",
+    "back": "Renal artery stenosis can arise from atherosclerosis or fibromuscular dysplasia."
+  },
+  {
+    "id": 395,
+    "chapter": 25,
+    "front": "What is the key clinical point about Obstructive Sleep Apnea?",
+    "back": "Repeated airway collapse causes hypoxemia, arousal, sympathetic surges, and large pressure swings."
+  },
+  {
+    "id": 396,
+    "chapter": 26,
+    "front": "What is the key clinical point about One Vascular System, Different Clinical Syndromes?",
+    "back": "The aorta, peripheral arteries, and veins form a continuous transport system, but disease in each region creates a different threat."
+  },
+  {
+    "id": 397,
+    "chapter": 26,
+    "front": "What is the key clinical point about Acute Aortic Syndromes?",
+    "back": "Acute aortic syndrome includes aortic dissection, intramural hematoma, and penetrating atherosclerotic ulcer."
+  },
+  {
+    "id": 398,
+    "chapter": 26,
+    "front": "What is the key clinical point about Peripheral Arterial Disease?",
+    "back": "Peripheral arterial disease most often reflects atherosclerotic narrowing of lower-extremity arteries."
+  },
+  {
+    "id": 399,
+    "chapter": 26,
+    "front": "What is the key clinical point about Chronic Limb-Threatening Ischemia?",
+    "back": "Rest pain, nonhealing ulceration, or gangrene caused by arterial insufficiency defines a high-risk limb syndrome."
+  },
+  {
+    "id": 400,
+    "chapter": 26,
+    "front": "What is the key clinical point about Acute Limb Ischemia?",
+    "back": "Acute limb ischemia results from sudden arterial obstruction due to embolism, thrombosis, dissection, graft failure, or trauma."
+  },
+  {
+    "id": 401,
+    "chapter": 26,
+    "front": "What is the key clinical point about Venous Thromboembolism?",
+    "back": "Venous thromboembolism includes deep-vein thrombosis and pulmonary embolism."
+  },
+  {
+    "id": 402,
+    "chapter": 26,
+    "front": "What is the key clinical point about Risk Stratification in Pulmonary Embolism?",
+    "back": "The immediate question is whether the pulmonary embolism is causing hemodynamic failure."
+  },
+  {
+    "id": 403,
+    "chapter": 26,
+    "front": "What is the key clinical point about Anticoagulation?",
+    "back": "Anticoagulation prevents clot extension and recurrence while natural fibrinolysis reduces thrombus burden."
+  },
+  {
+    "id": 404,
+    "chapter": 26,
+    "front": "What is the key clinical point about Special Settings?",
+    "back": "Pregnancy-associated thrombosis requires agents that do not cross the placenta in harmful amounts; low-molecular-weight heparin is commonly used."
+  },
+  {
+    "id": 405,
+    "chapter": 26,
+    "front": "What is the key clinical point about Post-Thrombotic and Post-Embolic Follow-Up?",
+    "back": "After deep-vein thrombosis, chronic venous obstruction and valve damage can cause swelling, heaviness, skin change, and ulceration."
+  },
+  {
+    "id": 406,
+    "chapter": 26,
+    "front": "What is the key clinical point about Thoracic Aortic Aneurysm Surveillance?",
+    "back": "Surveillance intervals depend on diameter, location, growth, cause, and proximity to an intervention threshold."
+  },
+  {
+    "id": 407,
+    "chapter": 26,
+    "front": "What is the key clinical point about Heritable Aortopathy?",
+    "back": "Marfan, Loeys-Dietz, vascular Ehlers-Danlos, smooth-muscle gene disorders, bicuspid valve-associated disease, and familial nonsyndromic aortopathy have different natural histories."
+  },
+  {
+    "id": 408,
+    "chapter": 26,
+    "front": "What is the key clinical point about Abdominal Aortic Aneurysm?",
+    "back": "Abdominal aneurysm is strongly associated with age, male sex, tobacco exposure, family history, and atherosclerosis."
+  },
+  {
+    "id": 409,
+    "chapter": 26,
+    "front": "What is the key clinical point about Branch-Vessel Malperfusion in Dissection?",
+    "back": "Dissection can obstruct coronary, carotid, spinal, mesenteric, renal, or limb arteries."
+  },
+  {
+    "id": 410,
+    "chapter": 26,
+    "front": "What is the key clinical point about Long-Term Care After Dissection?",
+    "back": "Survivors require strict blood-pressure control, imaging of the entire residual aorta, and counseling about symptoms and exercise."
+  },
+  {
+    "id": 411,
+    "chapter": 27,
+    "front": "What is the key clinical point about The Pulmonary Circulation?",
+    "back": "The pulmonary circulation normally carries the entire cardiac output through a low-pressure, low-resistance vascular bed."
+  },
+  {
+    "id": 412,
+    "chapter": 27,
+    "front": "What is the key clinical point about The Right Ventricle Under Load?",
+    "back": "The right ventricle is adapted to pump volume into a compliant, low-resistance circuit."
+  },
+  {
+    "id": 413,
+    "chapter": 27,
+    "front": "What is the key clinical point about Clinical Presentation?",
+    "back": "Early symptoms are nonspecific: exertional breathlessness, fatigue, reduced endurance, chest pressure, lightheadedness, or palpitations."
+  },
+  {
+    "id": 414,
+    "chapter": 27,
+    "front": "What is the key clinical point about Classification by Cause?",
+    "back": "Pulmonary arterial hypertension is a precapillary vascular disease and includes idiopathic, heritable, drug-associated, connective-tissue-associated, portal-hypertension-associated, congenital-heart-associated, and several rarer forms."
+  },
+  {
+    "id": 415,
+    "chapter": 27,
+    "front": "What is the key clinical point about Diagnostic Evaluation?",
+    "back": "The evaluation confirms pulmonary hypertension, estimates severity, and finds the cause."
+  },
+  {
+    "id": 416,
+    "chapter": 27,
+    "front": "What is the key clinical point about Risk Assessment?",
+    "back": "Prognosis reflects symptoms, functional class, exercise capacity, right ventricular performance, biomarkers, right atrial pressure, cardiac output, oxygenation, and disease trajectory."
+  },
+  {
+    "id": 417,
+    "chapter": 27,
+    "front": "What is the key clinical point about Pulmonary Arterial Hypertension Treatment?",
+    "back": "General care includes appropriate activity, vaccination, oxygen when hypoxemia is present, diuretics for congestion, iron assessment, pregnancy prevention counseling, and management of rhythm disorders."
+  },
+  {
+    "id": 418,
+    "chapter": 27,
+    "front": "What is the key clinical point about Left-Heart and Lung-Disease Pulmonary Hypertension?",
+    "back": "In left-heart disease, treatment targets volume, blood pressure, ventricular dysfunction, rhythm, ischemia, and valve disease."
+  },
+  {
+    "id": 419,
+    "chapter": 27,
+    "front": "What is the key clinical point about Chronic Thromboembolic Pulmonary Hypertension?",
+    "back": "Chronic thromboembolic disease should be considered when breathlessness persists after pulmonary embolism or when perfusion imaging shows mismatched defects."
+  },
+  {
+    "id": 420,
+    "chapter": 27,
+    "front": "What is the key clinical point about Acute Right Ventricular Failure?",
+    "back": "Acute right ventricular failure may result from massive pulmonary embolism, acute respiratory distress syndrome, severe hypoxemia, mechanical ventilation, right ventricular infarction, acute pulmonary hypertension, postoperative injury, or decompensated chronic disease."
+  },
+  {
+    "id": 421,
+    "chapter": 27,
+    "front": "What is the key clinical point about Rhythm, Pregnancy, and Procedures?",
+    "back": "The failing right ventricle depends on coordinated atrial contribution and adequate filling time."
+  },
+  {
+    "id": 422,
+    "chapter": 27,
+    "front": "What is the key clinical point about Long-Term and Palliative Care?",
+    "back": "Patients may face complex medicine schedules, infusion pumps, oxygen, travel limitations, financial strain, and uncertainty."
+  },
+  {
+    "id": 423,
+    "chapter": 27,
+    "front": "What is the key clinical point about Pulmonary Vascular Hemodynamics?",
+    "back": "Mean pulmonary artery pressure reflects flow, resistance, and downstream left atrial pressure."
+  },
+  {
+    "id": 424,
+    "chapter": 27,
+    "front": "What is the key clinical point about Right-Heart Catheter Technique?",
+    "back": "The pressure transducer is zeroed at a reference level approximating the left atrium."
+  },
+  {
+    "id": 425,
+    "chapter": 27,
+    "front": "What is the key clinical point about Vasoreactivity Testing?",
+    "back": "Acute vasoreactivity testing uses a short-acting pulmonary vasodilator during catheterization."
+  },
+  {
+    "id": 426,
+    "chapter": 28,
+    "front": "What is the key clinical point about Interconnected Disease?",
+    "back": "Cardiovascular disease, diabetes, obesity, and chronic kidney disease are not separate problems that merely coexist."
+  },
+  {
+    "id": 427,
+    "chapter": 28,
+    "front": "What is the key clinical point about Diabetes and the Cardiovascular System?",
+    "back": "Diabetes accelerates atherosclerosis and increases the risk of myocardial infarction, stroke, peripheral arterial disease, heart failure, kidney failure, and death."
+  },
+  {
+    "id": 428,
+    "chapter": 28,
+    "front": "What is the key clinical point about Detecting Diabetes and Prediabetes?",
+    "back": "Diagnosis may use fasting glucose, glycated hemoglobin, random glucose with classic symptoms, or an oral glucose tolerance test."
+  },
+  {
+    "id": 429,
+    "chapter": 28,
+    "front": "What is the key clinical point about Glucose-Lowering Therapy and Organ Protection?",
+    "back": "Medication should be chosen according to cardiovascular disease, heart failure, kidney disease, weight goals, hypoglycemia risk, adverse effects, cost, and patient preference."
+  },
+  {
+    "id": 430,
+    "chapter": 28,
+    "front": "What is the key clinical point about Obesity as a Chronic Disease?",
+    "back": "Obesity is a chronic, relapsing disease influenced by biology, environment, medicines, sleep, stress, food access, and social conditions."
+  },
+  {
+    "id": 431,
+    "chapter": 28,
+    "front": "What is the key clinical point about Chronic Kidney Disease and Cardiovascular Risk?",
+    "back": "Chronic kidney disease is defined by persistent reduced filtration or markers of kidney damage."
+  },
+  {
+    "id": 432,
+    "chapter": 28,
+    "front": "What is the key clinical point about Cardiorenal Syndrome?",
+    "back": "The heart and kidneys influence each other through perfusion, venous pressure, hormones, inflammation, and treatment."
+  },
+  {
+    "id": 433,
+    "chapter": 28,
+    "front": "What is the key clinical point about Lipids and Blood Pressure in Cardiometabolic Disease?",
+    "back": "Diabetes and kidney disease often create high absolute atherosclerotic risk."
+  },
+  {
+    "id": 434,
+    "chapter": 28,
+    "front": "What is the key clinical point about Fatty Liver, Sleep, and Inflammation?",
+    "back": "Metabolic dysfunction-associated steatotic liver disease is closely linked to obesity, insulin resistance, and cardiovascular risk."
+  },
+  {
+    "id": 435,
+    "chapter": 28,
+    "front": "What is the key clinical point about Hypoglycemia and Acute Illness?",
+    "back": "Hypoglycemia triggers catecholamine release, tachycardia, blood-pressure change, ischemia, and arrhythmia."
+  },
+  {
+    "id": 436,
+    "chapter": 28,
+    "front": "What is the key clinical point about Integrated Clinical Care?",
+    "back": "Fragmented care can produce contradictory advice, duplicate tests, and medicines that work against each other."
+  },
+  {
+    "id": 437,
+    "chapter": 28,
+    "front": "What is the key clinical point about Insulin Resistance and Metabolic Flexibility?",
+    "back": "Insulin normally promotes glucose uptake, restrains hepatic glucose production, and regulates lipid storage."
+  },
+  {
+    "id": 438,
+    "chapter": 28,
+    "front": "What is the key clinical point about Diabetic Vascular Disease?",
+    "back": "Advanced glycation end products cross-link proteins, stiffen vessels, and activate inflammatory receptors."
+  },
+  {
+    "id": 439,
+    "chapter": 28,
+    "front": "What is the key clinical point about Individualizing Glycemic Goals?",
+    "back": "The ideal glucose target depends on age, disease duration, cardiovascular and kidney disease, hypoglycemia risk, cognition, frailty, life expectancy, treatment burden, and preference."
+  },
+  {
+    "id": 440,
+    "chapter": 28,
+    "front": "What is the key clinical point about Metformin?",
+    "back": "Metformin reduces hepatic glucose production and improves insulin sensitivity."
+  },
+  {
+    "id": 441,
+    "chapter": 29,
+    "front": "What is the key clinical point about Prevention Across the Life Course?",
+    "back": "Cardiovascular prevention begins before disease is visible."
+  },
+  {
+    "id": 442,
+    "chapter": 29,
+    "front": "What is the key clinical point about Risk Assessment?",
+    "back": "Risk estimation combines age, sex, blood pressure, cholesterol, diabetes, tobacco exposure, kidney function, and other variables to estimate the likelihood of an event."
+  },
+  {
+    "id": 443,
+    "chapter": 29,
+    "front": "What is the key clinical point about Lipoprotein-Related Risk?",
+    "back": "Low-density lipoprotein particles enter the arterial wall and contribute causally to atherosclerosis."
+  },
+  {
+    "id": 444,
+    "chapter": 29,
+    "front": "What is the key clinical point about Blood Pressure and Diabetes Prevention?",
+    "back": "Accurate blood-pressure measurement, home monitoring, dietary improvement, activity, weight management, and medication reduce stroke, heart failure, kidney disease, and coronary events."
+  },
+  {
+    "id": 445,
+    "chapter": 29,
+    "front": "What is the key clinical point about Tobacco and Nicotine?",
+    "back": "Combustible tobacco injures endothelium, promotes thrombosis, reduces oxygen delivery, and accelerates atherosclerosis."
+  },
+  {
+    "id": 446,
+    "chapter": 29,
+    "front": "What is the key clinical point about Nutrition?",
+    "back": "A heart-supporting dietary pattern emphasizes vegetables, fruits, legumes, whole grains, nuts, seeds, fish, and unsaturated fats while limiting sodium, refined carbohydrates, processed meat, and trans fat."
+  },
+  {
+    "id": 447,
+    "chapter": 29,
+    "front": "What is the key clinical point about Physical Activity and Fitness?",
+    "back": "Regular aerobic activity lowers cardiovascular risk, improves blood pressure, insulin sensitivity, mood, sleep, and functional capacity."
+  },
+  {
+    "id": 448,
+    "chapter": 29,
+    "front": "What is the key clinical point about Weight, Sleep, and Psychosocial Health?",
+    "back": "Weight management focuses on health improvement rather than appearance."
+  },
+  {
+    "id": 449,
+    "chapter": 29,
+    "front": "What is the key clinical point about Aspirin and Preventive Medication?",
+    "back": "Aspirin is established in many forms of secondary prevention, where recurrent event risk commonly outweighs bleeding risk."
+  },
+  {
+    "id": 450,
+    "chapter": 29,
+    "front": "What is the key clinical point about Secondary Prevention?",
+    "back": "After myocardial infarction, stroke, peripheral arterial disease, or revascularization, prevention becomes part of treatment."
+  },
+  {
+    "id": 451,
+    "chapter": 29,
+    "front": "What is the key clinical point about Population Health?",
+    "back": "Individual counseling occurs within environments that shape choices."
+  },
+  {
+    "id": 452,
+    "chapter": 29,
+    "front": "What is the key clinical point about Communication and Shared Decisions?",
+    "back": "Risk communication works best with absolute numbers, consistent time frames, and plain language."
+  },
+  {
+    "id": 453,
+    "chapter": 29,
+    "front": "What is the key clinical point about Cumulative Exposure and Lifetime Risk?",
+    "back": "Risk factors cause damage through intensity and duration."
+  },
+  {
+    "id": 454,
+    "chapter": 29,
+    "front": "What is the key clinical point about Dietary Patterns?",
+    "back": "Mediterranean-style and DASH-type patterns share vegetables, fruit, legumes, nuts, whole grains, unsaturated oils, and limited highly processed food."
+  },
+  {
+    "id": 455,
+    "chapter": 29,
+    "front": "What is the key clinical point about Sodium and Potassium?",
+    "back": "High sodium intake raises pressure in salt-sensitive individuals and contributes to fluid retention."
+  },
+  {
+    "id": 456,
+    "chapter": 30,
+    "front": "What is the key clinical point about Cardiovascular Care Across Competing Risks?",
+    "back": "Complex illness changes the meaning of cardiovascular risk."
+  },
+  {
+    "id": 457,
+    "chapter": 30,
+    "front": "What is the key clinical point about Foundations of Cardio-Oncology?",
+    "back": "Cancer and cardiovascular disease share risk factors, including age, tobacco exposure, obesity, diabetes, inflammation, and genetic susceptibility."
+  },
+  {
+    "id": 458,
+    "chapter": 30,
+    "front": "What is the key clinical point about Vascular, Rhythm, and Metabolic Toxicity?",
+    "back": "Cancer treatments may cause hypertension, arterial thrombosis, vasospasm, accelerated atherosclerosis, pulmonary hypertension, or venous thromboembolism."
+  },
+  {
+    "id": 459,
+    "chapter": 30,
+    "front": "What is the key clinical point about Thrombosis and Bleeding in Cancer?",
+    "back": "Cancer increases venous thromboembolism through tumor biology, immobility, surgery, catheters, and systemic treatment."
+  },
+  {
+    "id": 460,
+    "chapter": 30,
+    "front": "What is the key clinical point about Pericardial Disease and Cardiac Masses?",
+    "back": "Malignant pericardial effusion may cause dyspnea or tamponade."
+  },
+  {
+    "id": 461,
+    "chapter": 30,
+    "front": "What is the key clinical point about Preoperative Cardiovascular Assessment?",
+    "back": "The purpose of preoperative assessment is to change management when doing so will improve outcomes."
+  },
+  {
+    "id": 462,
+    "chapter": 30,
+    "front": "What is the key clinical point about Coronary Disease Around Surgery?",
+    "back": "Coronary revascularization is not performed solely to make most noncardiac operations safer."
+  },
+  {
+    "id": 463,
+    "chapter": 30,
+    "front": "What is the key clinical point about Medication Management?",
+    "back": "Chronic beta blockers are generally continued unless a specific contraindication emerges."
+  },
+  {
+    "id": 464,
+    "chapter": 30,
+    "front": "What is the key clinical point about Perioperative Myocardial Injury?",
+    "back": "Myocardial injury after noncardiac surgery may result from plaque rupture, oxygen supply-demand imbalance, hypotension, anemia, hypoxemia, tachycardia, or sepsis."
+  },
+  {
+    "id": 465,
+    "chapter": 30,
+    "front": "What is the key clinical point about Heart Failure and Valve Disease Around Surgery?",
+    "back": "Heart failure increases perioperative risk, particularly when symptoms are active or ventricular function is poor."
+  },
+  {
+    "id": 466,
+    "chapter": 30,
+    "front": "What is the key clinical point about Cardiovascular Problems in Critical Illness?",
+    "back": "Sepsis can cause vasodilation, myocardial depression, tachycardia, arrhythmia, and microvascular injury."
+  },
+  {
+    "id": 467,
+    "chapter": 30,
+    "front": "What is the key clinical point about Goals, Prognosis, and Palliative Care?",
+    "back": "Complex decisions require clarity about what the patient hopes to preserve: longevity, cancer control, independence, cognition, relief of breathlessness, time at home, or avoidance of burdensome procedures."
+  },
+  {
+    "id": 468,
+    "chapter": 30,
+    "front": "What is the key clinical point about Baseline Cardio-Oncology Risk?",
+    "back": "Baseline assessment estimates the likelihood that treatment will produce clinically important toxicity."
+  },
+  {
+    "id": 469,
+    "chapter": 30,
+    "front": "What is the key clinical point about Anthracycline Injury?",
+    "back": "Anthracyclines generate oxidative and topoisomerase-related myocardial injury."
+  },
+  {
+    "id": 470,
+    "chapter": 30,
+    "front": "What is the key clinical point about HER2-Targeted and Other Signaling Therapies?",
+    "back": "HER2-targeted therapy can impair cardiomyocyte survival signaling and produce ventricular dysfunction that is often reversible."
+  },
+  {
+    "id": 471,
+    "chapter": 31,
+    "front": "What is the key clinical point about From Observation to Better Care?",
+    "back": "Cardiovascular medicine advances through a chain of evidence."
+  },
+  {
+    "id": 472,
+    "chapter": 31,
+    "front": "What is the key clinical point about Turning a Question Into a Study?",
+    "back": "A focused question defines the population, intervention, comparator, and outcomes."
+  },
+  {
+    "id": 473,
+    "chapter": 31,
+    "front": "What is the key clinical point about Randomization, Control, and Blinding?",
+    "back": "Randomization balances known and unknown prognostic factors on average and supports a causal interpretation."
+  },
+  {
+    "id": 474,
+    "chapter": 31,
+    "front": "What is the key clinical point about Outcomes That Matter?",
+    "back": "Mortality, stroke, myocardial infarction, hospitalization, symptoms, function, and quality of life are patient-important outcomes."
+  },
+  {
+    "id": 475,
+    "chapter": 31,
+    "front": "What is the key clinical point about Power, Sample Size, and Early Stopping?",
+    "back": "Sample size depends on expected event rate, effect size, acceptable error rates, follow-up, and loss to follow-up."
+  },
+  {
+    "id": 476,
+    "chapter": 31,
+    "front": "What is the key clinical point about Intention-to-Treat and Missing Data?",
+    "back": "Intention-to-treat analysis compares participants according to randomized assignment, preserving the benefits of randomization."
+  },
+  {
+    "id": 477,
+    "chapter": 31,
+    "front": "What is the key clinical point about Bias and Confounding?",
+    "back": "Selection bias occurs when enrollment or analysis creates groups that differ in prognosis."
+  },
+  {
+    "id": 478,
+    "chapter": 31,
+    "front": "What is the key clinical point about Noninferiority and Equivalence?",
+    "back": "Noninferiority trials ask whether a new treatment is not unacceptably worse than a standard by more than a prespecified margin."
+  },
+  {
+    "id": 479,
+    "chapter": 31,
+    "front": "What is the key clinical point about Subgroups and Heterogeneity?",
+    "back": "Subgroup analysis asks whether treatment effect differs across patient groups."
+  },
+  {
+    "id": 480,
+    "chapter": 31,
+    "front": "What is the key clinical point about Diagnostic Test Research?",
+    "back": "Sensitivity describes detection among people with disease; specificity describes correct exclusion among those without it."
+  },
+  {
+    "id": 481,
+    "chapter": 31,
+    "front": "What is the key clinical point about Meta-Analysis and Guidelines?",
+    "back": "Meta-analysis combines studies to increase precision, but a pooled number is only as trustworthy as the included evidence."
+  },
+  {
+    "id": 482,
+    "chapter": 31,
+    "front": "What is the key clinical point about Translational Research?",
+    "back": "Translation begins with a target that plausibly affects disease."
+  },
+  {
+    "id": 483,
+    "chapter": 31,
+    "front": "What is the key clinical point about Precision Medicine and Data Science?",
+    "back": "Genomics, proteomics, imaging, sensors, and electronic records create large datasets."
+  },
+  {
+    "id": 484,
+    "chapter": 31,
+    "front": "What is the key clinical point about Implementation and Learning Health Systems?",
+    "back": "Evidence does not improve health until it is used."
+  },
+  {
+    "id": 485,
+    "chapter": 31,
+    "front": "What is the key clinical point about Reading a Paper at the Bedside?",
+    "back": "A practical appraisal asks: Was the question important?"
+  },
+  {
+    "id": 486,
+    "chapter": 32,
+    "front": "What is the key clinical point about From Information to a Clinical Decision?",
+    "back": "Cardiovascular care produces large amounts of information: symptoms, examination findings, electrocardiograms, biomarkers, images, hemodynamics, genetic results, and risk estimates."
+  },
+  {
+    "id": 487,
+    "chapter": 32,
+    "front": "What is the key clinical point about Building a Problem Representation?",
+    "back": "A problem representation is a concise summary containing the features that drive diagnosis and management."
+  },
+  {
+    "id": 488,
+    "chapter": 32,
+    "front": "What is the key clinical point about Urgency Before Elegance?",
+    "back": "The first bedside question is whether the patient is unstable."
+  },
+  {
+    "id": 489,
+    "chapter": 32,
+    "front": "What is the key clinical point about Bayesian Reasoning in Plain Language?",
+    "back": "Every diagnosis begins with a prior probability based on prevalence, risk factors, and presentation."
+  },
+  {
+    "id": 490,
+    "chapter": 32,
+    "front": "What is the key clinical point about Avoiding Cognitive Error?",
+    "back": "Anchoring occurs when the first diagnosis dominates despite conflicting evidence."
+  },
+  {
+    "id": 491,
+    "chapter": 32,
+    "front": "What is the key clinical point about Choosing the Next Test?",
+    "back": "A test should answer a defined question."
+  },
+  {
+    "id": 492,
+    "chapter": 32,
+    "front": "What is the key clinical point about Treatment as a Diagnostic Probe?",
+    "back": "Response to treatment sometimes adds evidence, but it is rarely specific."
+  },
+  {
+    "id": 493,
+    "chapter": 32,
+    "front": "What is the key clinical point about Shared Decision Making?",
+    "back": "Shared decision making combines the best evidence with the patient's values, goals, and circumstances."
+  },
+  {
+    "id": 494,
+    "chapter": 32,
+    "front": "What is the key clinical point about Informed Consent and Capacity?",
+    "back": "Informed consent requires understandable information, voluntariness, and decision-making capacity."
+  },
+  {
+    "id": 495,
+    "chapter": 32,
+    "front": "What is the key clinical point about Communicating Risk and Uncertainty?",
+    "back": "Patients deserve to know what is known, what is uncertain, and how uncertainty changes the plan."
+  },
+  {
+    "id": 496,
+    "chapter": 32,
+    "front": "What is the key clinical point about Team-Based Cardiovascular Care?",
+    "back": "Modern cardiovascular care is delivered by teams."
+  },
+  {
+    "id": 497,
+    "chapter": 32,
+    "front": "What is the key clinical point about Handoffs and Transitions?",
+    "back": "Handoffs should communicate illness severity, active problems, diagnostic uncertainty, pending tests, treatment response, contingency plans, and tasks with named owners."
+  },
+  {
+    "id": 498,
+    "chapter": 32,
+    "front": "What is the key clinical point about Medication Safety and Adherence?",
+    "back": "Polypharmacy creates interactions, duplication, dosing errors, and treatment burden."
+  },
+  {
+    "id": 499,
+    "chapter": 32,
+    "front": "What is the key clinical point about Equity and Structural Barriers?",
+    "back": "Cardiovascular outcomes differ because exposure, access, diagnosis, treatment, and follow-up differ."
+  },
+  {
+    "id": 500,
+    "chapter": 32,
+    "front": "What is the key clinical point about Quality, Safety, and Learning From Error?",
+    "back": "Quality care is safe, effective, patient-centered, timely, efficient, and equitable."
+  }
+]
